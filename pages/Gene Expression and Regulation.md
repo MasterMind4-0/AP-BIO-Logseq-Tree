@@ -2,8 +2,8 @@ alias:: Unit 6
 
 - # Main Concepts
 - ((695c9546-201c-411b-9c3f-a3e5cf7e4640))
-	- Being made up of [[Nucleic Acid]] polymers
-- ((695c95a5-9bfb-48dd-8dd2-f6c379f4dfca))
+	- Being a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s (this is known as the monomer).
+		- ((695c95a5-9bfb-48dd-8dd2-f6c379f4dfca))
 - ---
 - # Notes
 - [[DNA]] = Deoxyribonucleic acid
