@@ -34,6 +34,8 @@ alias:: Unit 6
 		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is just a specific type of sugar. So, "sugar-phosphate" is just a general version of the two.
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
+			- Here you can see 5\` and 3\`. Here's a closer view:
+			  ![]
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
 			- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
