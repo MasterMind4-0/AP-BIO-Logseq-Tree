@@ -18,3 +18,4 @@ alias:: Unit 1
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.1.pdf)
+- [[Mr. Novelly's "Extra Resources"]]
