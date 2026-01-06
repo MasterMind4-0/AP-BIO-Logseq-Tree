@@ -44,6 +44,7 @@ alias:: Unit 6
 			- **Three H-bonds** are formed between ==**Guanine**== and ==**Cytosine**==
 			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
 			- **Two H-bonds** are formed between ==**Adenine**== and ==**Thymine**==
+			  ![](../assets/uit-6/Adenine.And.Thymine.Paired.View.png)
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
