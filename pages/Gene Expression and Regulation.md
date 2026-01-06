@@ -13,13 +13,11 @@ alias:: Unit 6
 	- ==**Thymine**==
 	- Of these four bases, two are **purine** and two others are **pyrimidines**.
 		- ==**Adenine**== and ==**Guanine**== are **purine**.
-		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
-		- #+BEGIN_TIP
+		  #+BEGIN_TIP
 		  To recall ==**Adenine**== and ==**Guanine**== as purine — think of their initials: **AG**. AG (really, "Ag") is known as [silver](https://en.wikipedia.org/wiki/Silver) in the periodic table.
 		  #+END_TIP #card
+		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
 	-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
-- ---
-- #### Non-important implementation stuff
