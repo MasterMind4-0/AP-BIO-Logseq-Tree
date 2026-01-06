@@ -52,7 +52,8 @@ alias:: Unit 6
 		- **Conservative** model shows us a method where the [[DNA]] replication results in one molecule that consists of both original DNA strands (*identical to the original DNA molecule*) and another molecule that consists of two new strands (*with exactly the same sequences as the original molecule*).[^2]
 		- **Semi-conservative** model shows the two strands of [[DNA]] unwind from each other, and each acts as a template for synthesis of a new, complementary strand. This results in two DNA molecules with one original strand and one new strand.[^2]
 		- **Dispersive** model shows us a method where the [[DNA]] replication results in two DNA molecules that are mixtures, or “hybrids,” of parental (*the grey one at the start*) and daughter DNA (*two DNA molecules result*). In this model, each individual strand is a patchwork of original and new DNA.[^2]
-	- ### The Meselson-Stahl experiment itself
+	- **The Meselson-Stahl Experiment Itself**
+		-
 	-
 - ---
 - ## Extra Resources
