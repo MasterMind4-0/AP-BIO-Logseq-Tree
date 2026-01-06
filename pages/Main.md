@@ -1,4 +1,5 @@
--
+# How to use
+- Honestly speaking, this is a really heavy resource. My objective was to cover literally everything as in-depth as possible. My best advice to use
 - # Units
 - [[Gene Expression and Regulation]] - Unit 6
 - [[Unit 5]] - Unit 5
