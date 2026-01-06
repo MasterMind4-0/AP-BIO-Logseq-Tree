@@ -28,7 +28,7 @@ alias:: Unit 6
 	- Phosphate deoxyribose backbone
 		- A single "strand" is one these sugar-phosphate backbones.
 		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is just a specific type of sugar. So, "sugar-phosphate" is just a general version of the two.
-	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
+	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\` (pronounced as "*five prime*" and "*three prime*").
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 			- Here you can see 5\` and 3\`. Here's a closer view:
 			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Highlighted.Ends.jpg){:height 270, :width 460}
