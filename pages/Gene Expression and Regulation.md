@@ -35,7 +35,10 @@ alias:: Unit 6
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 	- ==**Cytosine**== is paired with ==**Guanine**==. ==**Adenine**== is paired with ==**Thymine**==.
-		- C -> ==**T**==
+		- ==**C**== -> ==**G**== and ==**A**== -> ==**T**==
+		- #+BEGIN_TIP
+		  You can remember this via GCAT. And knowing that the f
+		  #+END_TIP
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
