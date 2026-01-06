@@ -1,3 +1,4 @@
 tags:: Unit 1, [[Water Property]]
 
-- Cohesion is a
+- ![](../assets/unit-1/Water.Molecules.Diagram.png)
+- Cohesion is a special property of [[Water]]
