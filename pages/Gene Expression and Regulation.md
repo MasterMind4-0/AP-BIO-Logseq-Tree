@@ -21,4 +21,6 @@ alias:: Unit 6
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
--
+- ---
+- #### Non-important implementation stuff
+	-
