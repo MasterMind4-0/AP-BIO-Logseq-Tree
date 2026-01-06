@@ -1,10 +1,12 @@
 alias:: Unit 6
 
 - # Main Concepts
-- DNA
+- ((695c9546-201c-411b-9c3f-a3e5cf7e4640))
+-
 - ---
 - # Notes
 - [[DNA]] = Deoxyribonucleic acid
+  id:: 695c9546-201c-411b-9c3f-a3e5cf7e4640
 	- [[DNA]] is a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s.
 - These [[Nucleotide]]s have four different nitrogenous bases
 	- ==**Adenine**==
@@ -23,7 +25,7 @@ alias:: Unit 6
 	- ![](../assets/unit-6/Labeled.DNA.Helix.png)
 	- Phosphate deoxyribose backbone
 		- A single "strand" is one these sugar-phosphate backbones.
-		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is a sugar. So, "Sugar-phosphate" is just a general version of the latter.
+		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is just a specific type of sugar. So, "sugar-phosphate" is just a general version of the two.
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 - ---
