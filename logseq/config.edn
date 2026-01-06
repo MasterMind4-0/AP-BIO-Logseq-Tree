@@ -419,4 +419,6 @@
  ;;      ;use triple underscore `___` for slash `/` in page title
  ;;      ;use Percent-encoding for other invalid characters
  :file/name-format :triple-lowbar
- :default-home {:page "Main"}}
+ :default-home {:page "Main"}
+ :editor/preferred-pasting-file? true
+ :publishing/all-pages-public? false}
