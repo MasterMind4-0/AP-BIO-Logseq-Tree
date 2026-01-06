@@ -60,6 +60,7 @@ alias:: Unit 6
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
 - [Khan Academy Lessons](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation)
+  collapsed:: true
 	- [DNA and RNA structure](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/dna-and-rna-structure/v/introduction-to-nucleic-acids-and-nucleotides)
 	- [Replication](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/replication/v/antiparallel-structure-of-dna-strands)
 	- [Transcription and RNA processing](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/transcription-and-rna-processing/v/molecular-structure-of-rna)
