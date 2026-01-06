@@ -1,7 +1,10 @@
 alias:: Unit 6
 
 - # Main Concepts
-- # Important
-- ## Raw Notes
+- DNA
+- ---
+- # Notes
+- [[DNA]] =
+- ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
