@@ -32,7 +32,7 @@ alias:: Unit 6
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 			- Here you can see 5\` and 3\`. Here's a closer view:
 			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Highlighted.Ends.jpg){:height 270, :width 460}
-				- A good way to differentiate the two is 5\` will have a phosphate group on the end. Where 3\` doesn't.
+				- A good way to differentiate the two is 5\` will have a phosphate group (*red circle*) on the end. Where 3\` doesn't (*blue circle*).
 		- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Labeled.Carbons.jpg){:height 270, :width 460}
 			- The labels here show the carbons and what 3\` and 5\` were named after. According to Mr. Novelly, this isn't really necessary to know, but helps students understand where these names are coming from.
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
