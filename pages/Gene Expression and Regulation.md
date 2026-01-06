@@ -9,11 +9,11 @@ alias:: Unit 6
 	- [[DNA]] is a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s.
 - These [[Nucleotide]]s have four different nitrogenous bases
   id:: 695c95a5-9bfb-48dd-8dd2-f6c379f4dfca
-	- ==**Adenine**==
+	- ==**Adenine**== (*a-duhneen*)
 	  id:: 695c95d6-5a55-4e89-969b-e08ebe3cfe2f
-	- ==**Guanine**==
-	- ==**Cytosine**==
-	- ==**Thymine**==
+	- ==**Guanine**== (*gwah-neen*)
+	- ==**Cytosine**== (*seye-tuh-seen*)
+	- ==**Thymine**== (*theye-meen*)
 	- Of these four bases, two are **purine** and two others are **pyrimidines**.
 		- ==**Adenine**== and ==**Guanine**== are **purine**.
 			- id:: 695c9f7b-4c93-40f3-b28f-dc94b588b0c7
@@ -45,7 +45,37 @@ alias:: Unit 6
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
 - Meselson-Stahl Experiment
+	- Source[^1]
+	  ![](../assets/unit-6/Meselson-Stahl.Experiment.Suggested.Models.DNA.Replication.webp)
+	  Keep in mind that each line represents a single strand of the two that make up DNA.
+	- The above diagram shows us three different hypothesized DNA replication methods. **Conservative** shows us a method where the
+	-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
+- [Khan Academy Lessons](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation)
+	- [DNA and RNA structure](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/dna-and-rna-structure/v/introduction-to-nucleic-acids-and-nucleotides)
+	- [Replication](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/replication/v/antiparallel-structure-of-dna-strands)
+	- [Transcription and RNA processing](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/transcription-and-rna-processing/v/molecular-structure-of-rna)
+	- [Translation](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/translation/v/translation-mrna-to-protein)
+	- [Regulation of gene expression and cell specialization](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation)
+	- [Mutations](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/mutations-ap/v/an-introduction-to-genetic-mutations)
+	- [Biotechnology](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/biotechnology/v/introduction-to-genetic-engineering)
+- Test/Quiz Material
+	- Khan
+		- [Quiz 1](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-1?referrer=upsell)
+			- DNA and RNA structures
+			- DNA Replication
+			- Transcription and RNA processing
+		- [Quiz 2](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-2)
+			- Translation
+			- Regulation of gene expression and cell specialization
+		- [Quiz 3](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-3?referrer=upsell)
+			- Mutations
+			- Biotechnology
+		- [Unit test](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/test/gene-expression-and-regulation-unit-test?referrer=upsell)
+			- Entire unit
 - [[Mr. Novelly's "Extra Resources"]]
+- ## Sources
+- [^1]:https://openstax.org/books/biology/pages/14-3-basics-of-dna-replication
+- [^2]:https://www.khanacademy.org/science/biology/dna-as-the-genetic-material/dna-replication/a/mode-of-dna-replication-meselson-stahl-experiment
