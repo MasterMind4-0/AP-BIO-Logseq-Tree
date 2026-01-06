@@ -44,7 +44,7 @@ alias:: Unit 6
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
-- Meselson-Stahl Experiment
+- Meselson-Stahl Experiment (*DNA Replication*)
 	- Source[^1]
 	  ![](../assets/unit-6/Meselson-Stahl.Experiment.Suggested.Models.DNA.Replication.webp)
 	  Keep in mind that each line represents a single strand of the two that make up DNA.
