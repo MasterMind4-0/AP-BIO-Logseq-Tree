@@ -23,4 +23,3 @@ alias:: Unit 6
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
 - ---
 - #### Non-important implementation stuff
-	-
