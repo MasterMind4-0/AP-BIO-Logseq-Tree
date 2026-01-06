@@ -1,3 +1,3 @@
 tags:: Unit 1, [[Water Property]]
 
-- A
+- Adhesion is a special property of [[Water]] that allows water to stick to other materials.
