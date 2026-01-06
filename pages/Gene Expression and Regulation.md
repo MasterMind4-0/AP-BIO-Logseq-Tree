@@ -1,10 +1,7 @@
 alias:: Unit 6
 
 - # Main Concepts
-	- Being a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s (this is known as the monomer).
-		- ((695c95a5-9bfb-48dd-8dd2-f6c379f4dfca))
-			-
-			- ((695c9f7b-4c93-40f3-b28f-dc94b588b0c7))
+-
 - ---
 - # Notes
 - [[DNA]] = Deoxyribonucleic acid
@@ -40,9 +37,9 @@ alias:: Unit 6
 			- The labels here show the carbons and what 3\` and 5\` were named after. According to Mr. Novelly, this isn't really necessary to know, but helps students understand where these names are coming from.
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
-			- **Three H-bonds** are formed between ==**Guanine**== and ==**Cytosine**==
+			- **Three H-bonds** are formed between ==**Guanine**== and ==**Cytosine**==.
 			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg){:height 270, :width 460}
-			- **Two H-bonds** are formed between ==**Adenine**== and ==**Thymine**==
+			- **Two H-bonds** are formed between ==**Adenine**== and ==**Thymine**==.
 			  ![](../assets/unit-6/Adenine.And.Thymine.Paired.View.png){:height 270, :width 460}
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
