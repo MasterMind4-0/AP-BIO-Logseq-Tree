@@ -42,9 +42,9 @@ alias:: Unit 6
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
 			- **Three H-bonds** are formed between ==**Guanine**== and ==**Cytosine**==
-			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
+			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg){:height 269, :width 463}
 			- **Two H-bonds** are formed between ==**Adenine**== and ==**Thymine**==
-			  ![](../assets/uit-6/Adenine.And.Thymine.Paired.View.png)
+			  ![](../assets/unit-6/Adenine.And.Thymine.Paired.View.png){:height 129, :width 181}
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
