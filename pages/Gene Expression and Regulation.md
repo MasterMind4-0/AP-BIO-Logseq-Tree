@@ -20,7 +20,7 @@ alias:: Unit 6
 		  #+END_TIP #card
 		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
 - DNA Strands
-	- They are anti-par
+	- They are anti-parallel — meaning one strand is 5` to
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
