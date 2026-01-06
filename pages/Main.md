@@ -4,4 +4,4 @@
 - [[Unit 4]] - Unit 4
 - [[Unit 3]] - Unit 3
 - [[Unit 2]] - Unit 2
-- [[Unit 1]] - Unit 1
+- [[Chemistry of Life]] - Unit 1
