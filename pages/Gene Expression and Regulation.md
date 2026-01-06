@@ -14,7 +14,9 @@ alias:: Unit 6
 	- Of these four bases, two are **purine** and two others are **pyrimidines**.
 		- ==**Adenine**== and ==**Guanine**== are **purine**.
 		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
-		-
+		- #+BEGIN_TIP
+		  To recall **Adenine** and ==**Guanine**== as purine — think of their initials: **AG**. 
+		  #+END_TIP
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
