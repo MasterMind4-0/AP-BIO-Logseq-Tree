@@ -38,7 +38,7 @@ alias:: Unit 6
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
-		- This
+		- Also, remember that
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
