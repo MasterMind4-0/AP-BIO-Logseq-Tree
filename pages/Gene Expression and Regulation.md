@@ -67,6 +67,8 @@ alias:: Unit 6
 	- [Regulation of gene expression and cell specialization](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/regulation-of-gene-expression-and-cell-specialization/v/dna-and-chromatin-regulation)
 	- [Mutations](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/mutations-ap/v/an-introduction-to-genetic-mutations)
 	- [Biotechnology](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/biotechnology/v/introduction-to-genetic-engineering)
+- DNA Replication
+	- {{video https://youtu.be/Qqe4thU-os8}}
 - Test/Quiz Material
 	- Khan
 		- [Quiz 1](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-1?referrer=upsell)
