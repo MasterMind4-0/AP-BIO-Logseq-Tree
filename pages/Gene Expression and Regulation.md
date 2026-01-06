@@ -48,3 +48,4 @@ alias:: Unit 6
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
+- [[Mr. Novelly's "Extra Resources"]]
