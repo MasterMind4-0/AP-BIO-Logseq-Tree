@@ -4,6 +4,8 @@ alias:: Unit 6
 - ((695c9546-201c-411b-9c3f-a3e5cf7e4640))
 	- Being a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s (this is known as the monomer).
 		- ((695c95a5-9bfb-48dd-8dd2-f6c379f4dfca))
+			-
+			- ((695c9f7b-4c93-40f3-b28f-dc94b588b0c7))
 - ---
 - # Notes
 - [[DNA]] = Deoxyribonucleic acid
@@ -17,12 +19,13 @@ alias:: Unit 6
 	- ==**Thymine**==
 	- Of these four bases, two are **purine** and two others are **pyrimidines**.
 		- ==**Adenine**== and ==**Guanine**== are **purine**.
-		  #+BEGIN_TIP
-		  To recall ==**Adenine**== and ==**Guanine**== as purine — think of their initials: **AG**. AG (really, "Ag") is known as [silver](https://en.wikipedia.org/wiki/Silver) in the periodic table.
-		  
-		  Purines also have two rings
-		  #+END_TIP #card
-		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
+			- id:: 695c9f7b-4c93-40f3-b28f-dc94b588b0c7
+			  #+BEGIN_TIP
+			  To recall ==**Adenine**== and ==**Guanine**== as purine — think of their initials: **AG**. AG (really, "Ag") is known as [silver](https://en.wikipedia.org/wiki/Silver) in the periodic table.
+			  
+			  Purines also have two rings
+			  #+END_TIP #card
+				- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
 - DNA Strands
 	- ![](../assets/unit-6/Labeled.DNA.Helix.png)
 	- Phosphate deoxyribose backbone
