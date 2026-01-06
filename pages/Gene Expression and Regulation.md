@@ -11,6 +11,7 @@ alias:: Unit 6
 	- ==**Guanine**==
 	- ==**Cytosine**==
 	- ==**Thymine**==
+- Of these four bases, 2 are **pu
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
