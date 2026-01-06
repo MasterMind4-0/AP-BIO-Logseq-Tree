@@ -48,7 +48,7 @@ alias:: Unit 6
 	- Source[^1]
 	  ![](../assets/unit-6/Meselson-Stahl.Experiment.Suggested.Models.DNA.Replication.webp)
 	  Keep in mind that each line represents a single strand of the two that make up DNA.
-	- The above diagram shows us three different hypothesized DNA replication methods. **Conservative** shows us a method where the
+	- The above diagram shows us three different hypothesized DNA replication methods. **Conservative** shows us a method where the DNA replication results in one molecule that consists of both original DNA strands (identical to the original DNA molecule) and another molecule that consists of two new strands (with exactly the same sequences as the original molecule).
 	-
 - ---
 - ## Extra Resources
