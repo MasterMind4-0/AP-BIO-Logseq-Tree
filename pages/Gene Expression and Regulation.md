@@ -38,7 +38,7 @@ alias:: Unit 6
 			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Highlighted.Ends.jpg)
 				- A good way to differentiate the two is 5\` will have a phosphate group on the end. Where 3\` doesn't.
 		- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Labeled.Carbons.jpg)
-			- The labels here show the carbons and how 3\` and 5\` were named.
+			- The labels here show the carbons and what 3\` and 5\` were named after. According to Mr. Novelly, this isn't really necessary to know, but helps students understand where these names are coming from.
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
 			- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
