@@ -16,8 +16,9 @@ alias:: Unit 6
 		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
 		- #+BEGIN_TIP
 		  To recall ==**Adenine**== and ==**Guanine**== as purine — think of their initials: **AG**. AG (really, "Ag") is known as [silver](https://en.wikipedia.org/wiki/Silver) in the periodic table.
-		  #+END_TIP
+		  #+END_TIP #card
 	-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
+-
