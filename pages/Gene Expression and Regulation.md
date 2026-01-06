@@ -19,7 +19,8 @@ alias:: Unit 6
 		  Purines also have two rings
 		  #+END_TIP #card
 		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
-	-
+- DNA Strands
+	- They are anti-par
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
