@@ -37,7 +37,7 @@ alias:: Unit 6
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- ==**G**== -> ==**C**== and ==**A**== -> ==**T**==
 		- #+BEGIN_TIP
-		  You can remember this via 
+		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer, **G**rab **C**ash, **A**pple **T**ime.
 		  #+END_TIP
 - ---
 - ## Extra Resources
