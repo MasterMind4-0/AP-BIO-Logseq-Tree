@@ -3,4 +3,4 @@ alias:: DNA
 - # Main Concepts
 - ## Extra Resources
 - ### PDF of Slides
-	- ![](../assets/unit.6.pdf)
+	- ![](../assets/slideshows/unit.6.pdf)
