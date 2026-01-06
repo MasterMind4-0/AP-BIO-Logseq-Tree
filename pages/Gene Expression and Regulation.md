@@ -35,7 +35,8 @@ alias:: Unit 6
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 			- Here you can see 5\` and 3\`. Here's a closer view:
-			  ![](../assets/unit-6/)
+			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.Highlighted.Ends.jpg)
+			-
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
 			- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
