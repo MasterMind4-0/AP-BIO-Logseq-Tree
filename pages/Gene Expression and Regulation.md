@@ -41,7 +41,8 @@ alias:: Unit 6
 			- The labels here show the carbons and what 3\` and 5\` were named after. According to Mr. Novelly, this isn't really necessary to know, but helps students understand where these names are coming from.
 	- ==**Guanine**== is paired with ==**Cytosine**==. ==**Adenine**== is paired with ==**Thymine**==.
 		- These "pairs" are defined as two of the nitrogenous bases forming [[Hydrogen Bonds]] between each other. ==**Guanine**== and ==**Cytosine**== actually form **three H-bonds** while ==**Adenine**== and ==**Thymine**== only form **two**.
-			- ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
+			- Three H-bonds are formed between ==**==
+			  ![](../assets/unit-6/Guanine.And.Cytosine.Paired.View.jpg)
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
