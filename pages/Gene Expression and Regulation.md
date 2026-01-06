@@ -11,8 +11,10 @@ alias:: Unit 6
 	- ==**Guanine**==
 	- ==**Cytosine**==
 	- ==**Thymine**==
-- Of these four bases, two are **purine** and two others are **pyrimidines**.
-	- **Adenine** and **Gua
+	- Of these four bases, two are **purine** and two others are **pyrimidines**.
+		- ==**Adenine**== and ==**Guanine**== are **purine**.
+		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
+		-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
