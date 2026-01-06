@@ -14,6 +14,7 @@ alias:: Unit 6
 - These [[Nucleotide]]s have four different nitrogenous bases
   id:: 695c95a5-9bfb-48dd-8dd2-f6c379f4dfca
 	- ==**Adenine**==
+	  id:: 695c95d6-5a55-4e89-969b-e08ebe3cfe2f
 	- ==**Guanine**==
 	- ==**Cytosine**==
 	- ==**Thymine**==
@@ -33,6 +34,7 @@ alias:: Unit 6
 		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is just a specific type of sugar. So, "sugar-phosphate" is just a general version of the two.
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
+	- ==**Cytosine**== is paired with
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
