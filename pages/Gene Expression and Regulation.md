@@ -23,7 +23,7 @@ alias:: Unit 6
 	- ![](../assets/unit-6/Labeled.DNA.Helix.png)
 	- Phosphate deoxyribose backbone
 		- A single "strand" is one these sugar-phosphate backbones.
-		- Sugar-phosphate and phosphate deoxyribose
+		- "Sugar-phosphate" and "phosphate deoxyribose" are interchangeable because the "deoxyribose" is a sugar. So, "Sugar-phosphate" is just a general version of the latter.
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 - ---
