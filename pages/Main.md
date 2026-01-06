@@ -1,5 +1,5 @@
 # How to use
-- Honestly speaking, this is a really heavy resource. My objective was to cover literally everything as in-depth as possible. My best advice to use the search feature (top left icon or hit `ctrl` and then `k`) to find what you are looking for exactly. However, if you're willing to scroll through "*Notes*" sections in the [Notes][((695cf171-12d2-458e-9a13-5e9cdc215417))], you'll get the full explanation of everything (hopefully).
+- Honestly speaking, this is a really heavy resource. My objective was to cover literally everything as in-depth as possible. My best advice to use the search feature (top left icon or hit `ctrl` and then `k`) to find what you are looking for exactly. However, if you're willing to scroll through "*Notes*" sections in the [units](((695cf171-12d2-458e-9a13-5e9cdc215417))), you'll get the full explanation of everything (hopefully). If you'd prefer main ideas, check out the "*Main Contents*" section. Though even this can be a little heavy. Lastly, look at the "***
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
 - [[Gene Expression and Regulation]] - Unit 6
