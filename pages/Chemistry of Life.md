@@ -8,8 +8,8 @@ alias:: Unit 1
 	- ![](../assets/unit-1/Water.Molecules.Diagram.png)
 	- Water is incredibly important for life. These reasons are due to its properties.
 		- It's...
-		- Cohesion
-		- Adhesion
+		- [[Cohesion]]
+		- [[Adhesion]]
 		- Surface Tension
 		- Specific Heat Capacity
 		- Heat of Vaporization
