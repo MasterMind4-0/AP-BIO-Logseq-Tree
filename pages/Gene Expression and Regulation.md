@@ -20,7 +20,8 @@ alias:: Unit 6
 		  #+END_TIP #card
 		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
 - DNA Strands
-	- Phosphate deoxyribose
+	- Phosphate deoxyribose backbone
+		- A single "strand" is
 	- They are anti-parallel — meaning one strand is 5\` to 3\` and the other is 3\` to 5\`.
 		- ![](../assets/unit-6/In-depth.DNA.View.png)
 - ---
