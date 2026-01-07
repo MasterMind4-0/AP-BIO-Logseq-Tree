@@ -1,11 +1,12 @@
 - Electron distribution in a water molecule, giving it [certain properties]([[Water Property]]).
   ![](../assets/unit-1/Water.Molecules.Poles.diagram.jpeg)
 - ![](../assets/unit-1/Electronegativity.In.Different.Bonds.png)
+  The symbol at the "Polar Covalent" molecule has these symbols
 - Electronegativity is the tendency of an atom to attract shared electrons in a chemical bond. In covalent bonds, this leads to something known as **partial charges**.
 - ## Partial charges
 - ![](../assets/unit-1/Partial.Charges.In.ClH.png){:height 270, :width 460}
   This is a partially charged molecule known as Hydrogen Chlorine (HCl).
-	- The hydrogen atom of the molecule is partially positively charged. This happened because the chlorine atom has a **stronger electronegativity** compared to hydrogen. Which leads to the electrons being **pulled** towards the chlorine atom. Because **electrons are negative**, **the more electrons in an area, the more negative it's charge becomes**. And the opposite is true as well, **the less electrons the more positive an area's charge becomes**. You can think
+	- The hydrogen atom of the molecule is partially positively charged. This happened because the chlorine atom has a **stronger electronegativity** compared to hydrogen. Which leads to the electrons being **pulled** towards the chlorine atom. Because **electrons are negative**, **the more electrons in an area, the more negative it's charge becomes**. And the opposite is true as well, **the less electrons the more positive an area's charge becomes**.
 -
 -
 - ## Extra Resources
