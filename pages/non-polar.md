@@ -7,3 +7,5 @@ tags:: Unit 1
 	  "***non-polar -> no-polar -> no-poles***"
 	  #+END_TIP
 - {{embed ((695dbe3b-7bc2-4f1a-a3eb-736e84804e2d))}}
+- ## Extra Resources
+- [[Electronegativity]]; this
