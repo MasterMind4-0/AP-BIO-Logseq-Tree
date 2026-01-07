@@ -11,9 +11,12 @@ alias:: Unit 1
 	- Water is incredibly important for life. These reasons are due to its properties.
 		- It's...
 		- [[Cohesion]]
-			-
+			- Water sticks to water
 		- [[Adhesion]]
+			- Water sticks to other materials
+				- Specifically charged or polar ones.
 		- [[Surface Tension]]
+			- A special type of cohesion
 		- Specific Heat Capacity
 		- Heat of Vaporization
 		- Universal Solvent
