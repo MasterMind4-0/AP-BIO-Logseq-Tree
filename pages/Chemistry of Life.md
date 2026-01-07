@@ -40,7 +40,7 @@ alias:: Unit 1
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
 	- **[[polar]] can't typically form bonds with [[non-polar]]**. Because of this, water (*[[polar]]*) can't mix with oil (*[[non-polar]]*).
 		- #+BEGIN_TIP
-		  When looking at molecular structures of 
+		  When looking at molecular structures, be aware that large amounts of carbons and hydrogens typically mean the overall compound is [[non-polar]] 
 		  #+END_TIP
 	-
 - ---
