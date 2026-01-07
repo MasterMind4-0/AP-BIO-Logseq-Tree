@@ -39,8 +39,9 @@ alias:: Unit 1
 			  This spreads the water molecules evenly and further apart, making it **more dense** compared to liquid water.
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
 	- **[[polar]] can't typically form bonds with [[non-polar]]**. Because of this, water (*[[polar]]*) can't mix with oil (*[[non-polar]]*).
-		- When looking at molecular structures, be aware that **large amounts of carbons and hydrogens typically mean the overall compound is [[non-polar]]**.
-		  Also, **large amounts of bonds betwen oxygen and hydrogen typically means
+		- When looking at molecular structures, be aware that **large amounts of bonds between carbons and hydrogens typically mean the overall compound is [[non-polar]]**.
+			- Also, **large amounts of bonds between oxygen and hydrogen typically means [[polar]]**.
+		-
 	-
 - ---
 - ## Extra Resources
