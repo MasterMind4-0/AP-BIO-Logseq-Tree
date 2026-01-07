@@ -21,3 +21,4 @@
 - ## Extra Resources
 - https://youtu.be/PVL24HAesnc
   {{video https://youtu.be/PVL24HAesnc}}
+- You do some calculations to actually decipher which atom will be
