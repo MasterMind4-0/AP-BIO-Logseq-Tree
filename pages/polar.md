@@ -1,1 +1,2 @@
-- Polar is the result of a covalent bond between atoms of unequal [[Electronegativity]]. This causes it to develop poles (*a positive and a negative pole*)
+- Polar is the result of a covalent bond between atoms of unequal [[Electronegativity]]. This causes it to develop poles (*a positive and a negative pole*), hence the name "polar".
+	- <t
