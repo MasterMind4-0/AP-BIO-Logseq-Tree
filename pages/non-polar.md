@@ -8,4 +8,4 @@ tags:: Unit 1
 	  #+END_TIP
 - {{embed ((695dbe3b-7bc2-4f1a-a3eb-736e84804e2d))}}
 - ## Extra Resources
-- [[Electronegativity]]; this
+- [[Electronegativity]]; this page contains a lot of the definitions of the fancy words used in this page (words like "*partial charge*", )
