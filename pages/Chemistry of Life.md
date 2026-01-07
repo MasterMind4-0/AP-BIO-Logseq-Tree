@@ -22,8 +22,8 @@ alias:: Unit 1
 			- A special type of cohesion.
 		- [[Specific Heat Capacity]]
 			- Because of water's high [[Specific Heat Capacity]], it is used in maintaining [[Homeostasis]] and moderating climate.
-		- Heat of Vaporization
-			-
+		- [[Heat of Vaporization]]
+			- The amount of energy required to convert one gram of liquid into vapor (*at it's boiling point*)
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
