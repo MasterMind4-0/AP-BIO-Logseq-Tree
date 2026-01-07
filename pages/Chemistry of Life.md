@@ -34,6 +34,7 @@ alias:: Unit 1
 		- And the fact it is less dense as a solid.
 			- Ice actually floats, despite solids typically being dense (*therefore, would sink*). This is because of the [[H-bond]]s that hold molecules at a certain distance when frozen.
 			- ![](../assets/unit-1/Water.Structure.In.Different.States.jpg)
+			  This spreads the water molecules evenly and further apart, making it **more dense** compared to liquid water.
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
 	-
 - ---
