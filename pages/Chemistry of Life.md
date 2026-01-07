@@ -7,6 +7,7 @@ alias:: Unit 1
 - Important water
 	- ![](../assets/unit-1/Water.Molecules.Diagram.png)
 	  id:: 695d6d27-18a0-45cc-bbd5-8718ecf2c557
+	  𝛿+ and 𝛿- are partial charges. 𝛿+ is positive and 𝛿- is negative. Check out [[Electronegativity]].
 	- Water is incredibly important for life. These reasons are due to its properties.
 		- It's...
 		- [[Cohesion]]
