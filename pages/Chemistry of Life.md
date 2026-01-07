@@ -25,7 +25,7 @@ alias:: Unit 1
 		- [[Heat of Vaporization]]
 			- The amount of energy required to convert one gram of liquid into vapor (*at it's boiling point*).
 			- Water's [[Heat of Vaporization]] is **540 calories per gram**.
-			-
+			- When water evaporates, it cools. This is called "**Evaporative Heating**". This is why humans sweat.
 		- Universal Solvent
 			- Water is able to be used to dissolve most things, as long as they are polar.
 				- #+BEGIN_TIP
