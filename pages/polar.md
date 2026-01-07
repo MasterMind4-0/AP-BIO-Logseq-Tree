@@ -1,1 +1,1 @@
-- Polar is he result of a bond between atoms
+- Polar is the result of a covalent bond between atoms of
