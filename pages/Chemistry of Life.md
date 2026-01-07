@@ -16,7 +16,10 @@ alias:: Unit 1
 			- Water sticks to other materials
 				- Specifically charged or polar ones.
 		- [[Surface Tension]]
-			- Ability of a lig
+			- Ability of a liquid's (in this case water's) surface to resist force.
+				- #+BEGIN_EXAMPLE
+				  
+				  #+END_EXAMPLE
 			- A special type of cohesion
 		- Specific Heat Capacity
 		- Heat of Vaporization
