@@ -1,2 +1,1 @@
--
-	- https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.m8hgJTsB0RpOGXwEeHtW9gHaHa%3Fpid%3DApi&f=1&ipt=21552c9277d04299e04409f3b2a788a49313adfcf64978792c6fe3b54d8f41d3
+- ![](../assets/unit-1/Water.Molecules.Poles.diagram.jpeg)
