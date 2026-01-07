@@ -6,5 +6,5 @@ tags:: Unit 1
 		  To help remember this, think of non-polar as no-poles.
 		  "***non-polar -> no-polar -> no-poles***"
 		  #+END_TIP
-		- If you didn't really understand this explaination that well, check out [[Electronegativity]]
+		- If you didn't really understand this explaination that well, check out [[Electronegativity]]. It dives more into the definitions of "partial."
 -
