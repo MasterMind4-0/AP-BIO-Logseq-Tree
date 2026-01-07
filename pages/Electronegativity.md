@@ -5,7 +5,8 @@
 - Electronegativity is the tendency of an atom to attract shared electrons in a chemical bond. In covalent bonds, this leads to something known as **partial charges**.
 - ## No charge ([[non-polar]])
   id:: 695dc527-421f-446d-b068-05453bb5cbc0
--
+- ![](../assets/unit-1/Diatomic.O.Charge.Diagram.png){:height 270, :width 460}
+  This is
 - ## Partial charges ([[polar]])
   id:: 695dbe3b-0d8d-414d-9778-8b03a8f7b4be
 - ![](../assets/unit-1/Partial.Charges.In.ClH.png){:height 270, :width 460}
