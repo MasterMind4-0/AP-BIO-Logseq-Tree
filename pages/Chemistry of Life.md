@@ -17,9 +17,7 @@ alias:: Unit 1
 				- Specifically charged or polar ones.
 		- [[Surface Tension]]
 			- Ability of a liquid's (in this case water's) surface to resist force.
-				- #+BEGIN_EXAMPLE
-				  
-				  #+END_EXAMPLE
+				- Water striders
 			- A special type of cohesion
 		- Specific Heat Capacity
 		- Heat of Vaporization
