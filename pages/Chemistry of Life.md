@@ -24,7 +24,8 @@ alias:: Unit 1
 			- Because of water's high [[Specific Heat Capacity]], it is used in maintaining [[Homeostasis]] and moderating climate.
 		- [[Heat of Vaporization]]
 			- The amount of energy required to convert one gram of liquid into vapor (*at it's boiling point*).
-			- Water's [[Heat of Vaporization]] is **540 calories per gram**
+			- Water's [[Heat of Vaporization]] is **540 calories per gram**.
+			-
 		- Universal Solvent
 			- Water is able to be used to dissolve most things, as long as they are polar.
 				- #+BEGIN_TIP
@@ -36,6 +37,7 @@ alias:: Unit 1
 			- ![](../assets/unit-1/Water.Structure.In.Different.States.jpg)
 			  This spreads the water molecules evenly and further apart, making it **more dense** compared to liquid water.
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
+	-
 	-
 - ---
 - ## Extra Resources
