@@ -15,7 +15,7 @@ alias:: Unit 1
 		- Heat of Vaporization
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
-	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the [[polarity]] of Water
+	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.1.pdf)
