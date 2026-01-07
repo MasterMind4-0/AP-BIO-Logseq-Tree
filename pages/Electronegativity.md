@@ -6,6 +6,7 @@
 - ![](../assets/unit-1/Partial.Charges.In.ClH.png){:height 270, :width 460}
   This is a partially charged molecule known as Hydrogen Chlorine (HCl). Question is, how is partially charged?
 -
+-
 - ## Extra Resources
 - https://youtu.be/PVL24HAesnc
   {{video https://youtu.be/PVL24HAesnc}}
