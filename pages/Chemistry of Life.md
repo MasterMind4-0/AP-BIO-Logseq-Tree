@@ -17,7 +17,7 @@ alias:: Unit 1
 		- Heat of Vaporization
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
-	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has some partial charges.
+	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the positives are attracted to the negatives and the other way around
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.1.pdf)
