@@ -6,6 +6,7 @@ alias:: Unit 1
 - # Notes
 - Important water
 	- ![](../assets/unit-1/Water.Molecules.Diagram.png)
+	  id:: 695d6d27-18a0-45cc-bbd5-8718ecf2c557
 	- Water is incredibly important for life. These reasons are due to its properties.
 		- It's...
 		- [[Cohesion]]
@@ -15,7 +16,7 @@ alias:: Unit 1
 		- Heat of Vaporization
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
-	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[non-polar]]**
+	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has some partial charges.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.1.pdf)
