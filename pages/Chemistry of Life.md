@@ -20,7 +20,8 @@ alias:: Unit 1
 				- Water striders use surface tension to stay on top of the water
 				  ![](../assets/unit-1/Surface.Tension.Example.jpg)
 			- A special type of cohesion.
-		- Specific Heat Capacity
+		- [[Specific Heat Capacity]]
+			- Because of water's high [[Specific Heat Capacity]], it is used in maintaining [[Homeostasis]] and moderating climate.
 			-
 		- Heat of Vaporization
 		- Universal Solvent
