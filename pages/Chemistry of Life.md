@@ -10,11 +10,12 @@ alias:: Unit 1
 		- It's...
 		- [[Cohesion]]
 		- [[Adhesion]]
-		- Surface Tension
+		- [[Surface Tension]]
 		- Specific Heat Capacity
 		- Heat of Vaporization
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
+	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.1.pdf)
