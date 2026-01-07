@@ -5,7 +5,7 @@
 - ## Partial charges
 - ![](../assets/unit-1/Partial.Charges.In.ClH.png){:height 270, :width 460}
   This is a partially charged molecule known as Hydrogen Chlorine (HCl).
-	- The hydrogen atom of the molecule is partially positively charged. This happened because the chlorine atom has a stronger electronegativity compared to hydrogen. Which leads to the electrons being pulled towards the chlorine atom. Because **electrons are negative**. Meaning that **the more
+	- The hydrogen atom of the molecule is partially positively charged. This happened because the chlorine atom has a **stronger electronegativity** compared to hydrogen. Which leads to the electrons being **pulled** towards the chlorine atom. Because **electrons are negative**, **the more electrons in an area, the more negative it's charge becomes**.
 -
 -
 - ## Extra Resources
