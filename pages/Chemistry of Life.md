@@ -42,6 +42,7 @@ alias:: Unit 1
 		- When looking at molecular structures, be aware that **large amounts of bonds between carbons and hydrogens typically mean the overall compound is [[non-polar]]**.
 			- Also, **large amounts of bonds between oxygen and hydrogen typically means [[polar]]**.
 		- The reason soap can wash away oil with water is because of soap's interesting molecular structure.
+		  ![](../assets/unit-1/Soap.Molecular.Structure.png)
 	-
 - ---
 - ## Extra Resources
