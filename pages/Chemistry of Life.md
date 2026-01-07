@@ -26,7 +26,7 @@ alias:: Unit 1
 			- The amount of energy required to convert one gram of liquid into vapor (*at it's boiling point*).
 			- Water's [[Heat of Vaporization]] is **540 calories per gram**
 		- Universal Solvent
-			- Water is able to dissolve most things, as long as they are polar.
+			- Water is able to be used to dissolve most things, as long as they are polar.
 				- #+BEGIN_TIP
 				  "Like dissolves like"
 				  Polar dissolves polar, non-polar dissolves non-polar.
