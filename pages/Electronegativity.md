@@ -6,6 +6,7 @@
 - ## No charge ([[non-polar]])
   id:: 695dc527-421f-446d-b068-05453bb5cbc0
 - ![](../assets/unit-1/Diatomic.O.Charge.Diagram.png){:height 270, :width 460}
+  id:: 695dc562-5ccf-45ea-aab1-c358f6d6e48f
   This is a diatomic (*meaning "made of two atoms"*) oxygen molecule (O_{2}).
 	- For the sake of the explanation, know that an oxygen atom has a electronegativity of 3.44. Because of this, which would you think the electrons will go? We know they go to the atom with the larger electronegativity value, but what if they are the same? In such a case, **if the electronegativity of the atoms are the same, they will be evenly spread out and therefore there will be no charge**. This is often referred to as a [[non-polar]] molecule.
 	-
@@ -22,4 +23,5 @@
 - ## Extra Resources
 - https://youtu.be/PVL24HAesnc
   {{video https://youtu.be/PVL24HAesnc}}
-- You do some calculations to actually decipher which atom will be more electronegative than the other, [here's a source to find out how](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Atomic_and_Molecular_Properties/Electronegativity/Pauling_Electronegativity). However, it isn't necessary within AP Biology to know how to do this. You'll need [a chart](https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_%28data_page%29) of all the electronegativities to preform the calculations, however.
+- You do some calculations to actually decipher which atom will be more electronegative than the other, [here's a source to find out how](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Physical_Properties_of_Matter/Atomic_and_Molecular_Properties/Electronegativity/Pauling_Electronegativity). However, it isn't necessary within AP Biology to know how to do this. You'll need [a chart](https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_%28data_page%29) of all the electronegativities to preform the calculations, if you're curious.
+  id:: 695dc927-da3a-4f90-aced-7755c96e3a7a

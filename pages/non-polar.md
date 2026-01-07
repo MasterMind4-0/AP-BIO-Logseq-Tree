@@ -6,6 +6,6 @@ tags:: Unit 1
 	  To help remember this, think of non-polar as no-poles.
 	  "***non-polar -> no-polar -> no-poles***"
 	  #+END_TIP
-- {{embed ((695dbe3b-7bc2-4f1a-a3eb-736e84804e2d))}}
+- {{embed ((695dc562-5ccf-45ea-aab1-c358f6d6e48f))}}
 - ## Extra Resources
 - [[Electronegativity]]; this page contains a lot of the definitions of the fancy words used in this page (words like "*partial charge*")
