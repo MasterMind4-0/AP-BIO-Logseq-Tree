@@ -31,6 +31,7 @@ alias:: Unit 1
 				  "Like dissolves like"
 				  Polar dissolves polar, non-polar dissolves non-polar.
 				  #+END_TIP
+					-
 		- And the fact it is less dense as a solid.
 	- [[Cohesion]], [[Adhesion]], and [[Surface Tension]] are a result of the polarity of water. Water is **[[polar]]**, meaning it has partial charges — a negative and a positive. And, like magnets, the **positives are attracted to the negatives and the other way around**. This attraction gives way for [[Hydrogen Bond]]s. Which are responsible for the previously mentioned properties.
 	-
