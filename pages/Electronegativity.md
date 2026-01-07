@@ -3,7 +3,8 @@
 - ![](../assets/unit-1/Electronegativity.In.Different.Bonds.png)
 - Electronegativity is the tendency of an atom to attract shared electrons in a chemical bond. In covalent bonds, this leads to something known as **partial charges**.
 - ## Partial charges
-- ![](../assets/)
+- ![](../assets/unit-1/Partial.Charges.In.ClH.png){:height 270, :width 460}
+  This is a partially charged molecule known as
 -
 - ## Extra Resources
 - https://youtu.be/PVL24HAesnc
