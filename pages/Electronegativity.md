@@ -1,4 +1,4 @@
-- The electron negativity of a water molecule:
+- Electron distribution in a water molecule, giving it [certain properties]([[Water Property]])
   title:: Electronegativity
   ![](../assets/unit-1/Water.Molecules.Poles.diagram.jpeg)
 - Electronegativity is the tendency of an atom to attract shared electrons in a chemical bond.
