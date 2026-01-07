@@ -22,7 +22,7 @@ alias:: Unit 1
 			- A special type of cohesion.
 		- [[Specific Heat Capacity]]
 			- Because of water's high [[Specific Heat Capacity]], it is used in maintaining [[Homeostasis]] and moderating climate.
-			-
+			- Water has 1 calorie per gram
 		- Heat of Vaporization
 		- Universal Solvent
 		- And the fact it is less dense as a solid.
