@@ -41,7 +41,7 @@ alias:: Unit 1
 	- **[[polar]] can't typically form bonds with [[non-polar]]**. Because of this, water (*[[polar]]*) can't mix with oil (*[[non-polar]]*).
 		- When looking at molecular structures, be aware that **large amounts of bonds between carbons and hydrogens typically mean the overall compound is [[non-polar]]**.
 			- Also, **large amounts of bonds between oxygen and hydrogen typically means [[polar]]**.
-		- The reason soap can wash away oil with water is because of soap's interesting molecular structure.``
+		- The reason soap can wash away oil with water is because of soap's interesting molecular structure.
 	-
 - ---
 - ## Extra Resources
