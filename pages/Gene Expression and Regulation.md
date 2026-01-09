@@ -59,7 +59,8 @@ alias:: Unit 6
 	- ### DNA Replication Process
 	- ![](../assets/unit-6/DNA.Replication.Model.Labelled.png)
 	  The complete image of DNA Replication — don't worry, we'll go through it individually. This image shows a "**replication fork**". Image the DNA as a road. The road is forking.
-	-
+	- ![](../assets/unit-6/DNA.Replication.Topoisomerase.png){:height 270, :width 460}
+		-
 	-
 - ---
 - ## Extra Resources
