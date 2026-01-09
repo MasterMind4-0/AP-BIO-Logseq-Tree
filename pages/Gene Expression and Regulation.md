@@ -71,9 +71,10 @@ alias:: Unit 6
 		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the [[supercoil]] **. It basically takes this coiled part:
 		  ![](../assets/unit-6/DNA.Replication.Topoisomerase.Coiled.Highlight.png){:height 242, :width 241}
 		  And basically flattens it out. **This allows the the data in the to be easily accessed.** ==WRONG FIX PLEASE==
-		- #+BEGIN_TIP
-		  You can remember topoisomerase position (*and therefore hopefully function*) by how 
-		  #+END_TIP
+			- #+BEGIN_TIP
+			  You can remember topoisomerase position (*and therefore hopefully function*) by how topoisomerase starts with "**top**". And is therefore at the top (*the first*). 
+			  #+END_TIP
+		-
 	-
 - ---
 - ## Extra Resources
