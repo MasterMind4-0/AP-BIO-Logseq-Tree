@@ -58,7 +58,8 @@ alias:: Unit 6
 		- {{video https://youtu.be/0eHW2GiR49g}}
 	- ### DNA Replication Process
 	- ![](../assets/unit-6/DNA.Replication.Model.Labelled.png)
-	  The complete image of DNA Replication — don't worry, we'll go through it individually. This image shows a "**replication fork**". Image the DNA as a road. The road is forking.
+	  The complete image of DNA Replication — don't worry, we'll go through it individually. This image shows a "**replication fork**". Image the DNA as a road. The road is forking
+	- ### Pre
 	- ![](../assets/unit-6/DNA.Replication.Topoisomerase.png){:height 270, :width 460}
 		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the supercoil**. It basically takes this coiled part:
 		  ![](../assets/unit-6/DNA.Replication.Topoisomerase.Coiled.Highlight.png){:height 242, :width 241}
