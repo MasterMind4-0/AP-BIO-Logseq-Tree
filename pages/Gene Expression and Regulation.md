@@ -74,7 +74,7 @@ alias:: Unit 6
 			- #+BEGIN_TIP
 			  You can remember topoisomerase position (*and therefore hopefully function*) by how topoisomerase starts with "**top**". And is therefore at the top (*the first*). 
 			  #+END_TIP
-		-
+		- ![](../assets/unit-6/DNA.Replication.Helicase.png)
 	-
 - ---
 - ## Extra Resources
