@@ -61,7 +61,8 @@ alias:: Unit 6
 	  The complete image of DNA Replication — don't worry, we'll go through it individually. This image shows a "**replication fork**". Image the DNA as a road. The road is forking
 	- ### Pre-lesson
 	  Some important stuff to know before learning the steps.
-		- **5\` to 3\``
+		- Builds **5\` to 3\`**
+			- When DNA is replicated, it has to be **built from the 5\` to the 3\` end**. For example, here:
 	- ![](../assets/unit-6/DNA.Replication.Topoisomerase.png){:height 270, :width 460}
 		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the supercoil**. It basically takes this coiled part:
 		  ![](../assets/unit-6/DNA.Replication.Topoisomerase.Coiled.Highlight.png){:height 242, :width 241}
