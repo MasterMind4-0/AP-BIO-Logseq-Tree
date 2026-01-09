@@ -74,7 +74,8 @@ alias:: Unit 6
 			- #+BEGIN_TIP
 			  You can remember topoisomerase position (*and therefore hopefully function*) by how topoisomerase starts with "**top**". And is therefore at the top (*the first*). 
 			  #+END_TIP
-		- ![](../assets/unit-6/DNA.Replication.Helicase.png)
+		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
+			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**
 	-
 - ---
 - ## Extra Resources
