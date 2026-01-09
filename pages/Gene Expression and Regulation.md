@@ -63,6 +63,8 @@ alias:: Unit 6
 	  Some important stuff to know before learning the steps.
 		- Builds **5\` to 3\`**
 			- When DNA is replicated, it has to be **built from the 5\` to the 3\` end**. For example, here:
+			  ![](../assets/unit-6/DNA.Replication.Without.New.Strand.png){:height 270, :width 460}
+			-
 	- ![](../assets/unit-6/DNA.Replication.Topoisomerase.png){:height 270, :width 460}
 		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the supercoil**. It basically takes this coiled part:
 		  ![](../assets/unit-6/DNA.Replication.Topoisomerase.Coiled.Highlight.png){:height 242, :width 241}
