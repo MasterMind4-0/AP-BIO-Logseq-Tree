@@ -23,7 +23,7 @@ alias:: Unit 6
 			  Purines also have two rings
 			  #+END_TIP #card
 				- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
-- DNA Strands
+- ## DNA Strands
 	- ![](../assets/unit-6/Labeled.DNA.Helix.png){:height 270, :width 460}
 	- Phosphate deoxyribose backbone
 		- A single "strand" is one these sugar-phosphate backbones.
@@ -44,7 +44,7 @@ alias:: Unit 6
 		- #+BEGIN_TIP
 		  You can remember this via **G**rab **C**ash, **A**pple **T**ime. Or, if you'd prefer: **G**rab **C**ash, **A**void **T**axes.
 		  #+END_TIP
-- Meselson-Stahl Experiment (*DNA Replication*)
+- ## Meselson-Stahl Experiment (*DNA Replication*)
 	- Source[^1]
 	  ![](../assets/unit-6/Meselson-Stahl.Experiment.Suggested.Models.DNA.Replication.webp)
 	  Keep in mind that each line represents a single strand of the two that make up [[DNA]].
@@ -55,7 +55,8 @@ alias:: Unit 6
 	- **The Meselson-Stahl Experiment Itself**
 		- https://www.khanacademy.org/science/biology/dna-as-the-genetic-material/dna-replication/a/mode-of-dna-replication-meselson-stahl-experiment
 		- https://youtu.be/0eHW2GiR49g
-		  {{video https://youtu.be/0eHW2GiR49g}}
+		- {{video https://youtu.be/0eHW2GiR49g}}
+	-
 	-
 - ---
 - ## Extra Resources
