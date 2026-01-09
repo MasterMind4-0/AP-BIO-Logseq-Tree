@@ -58,7 +58,7 @@ alias:: Unit 6
 		- {{video https://youtu.be/0eHW2GiR49g}}
 	- ### DNA Replication Process
 	- ![](../assets/unit-6/DNA.Replication.Model.Labelled.png)
-	  The complete image of DNA Replication — don't worry, we'll go through it individually.
+	  The complete image of DNA Replication — don't worry, we'll go through it individually. This image shows a "*replication fork**".
 	-
 - ---
 - ## Extra Resources
