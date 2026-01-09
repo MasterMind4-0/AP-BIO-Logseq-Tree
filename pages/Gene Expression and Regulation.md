@@ -56,7 +56,9 @@ alias:: Unit 6
 		- https://www.khanacademy.org/science/biology/dna-as-the-genetic-material/dna-replication/a/mode-of-dna-replication-meselson-stahl-experiment
 		- https://youtu.be/0eHW2GiR49g
 		- {{video https://youtu.be/0eHW2GiR49g}}
+	- ### DNA Replication Process
 	- ![](../assets/unit-6/DNA.Replication.Model.Labelled.png)
+	  The complete image of DNA Replication — don't worry, we'll go through it individually.
 	-
 - ---
 - ## Extra Resources
