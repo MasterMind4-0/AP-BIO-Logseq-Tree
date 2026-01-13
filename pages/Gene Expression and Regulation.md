@@ -130,11 +130,12 @@ alias:: Unit 6
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
 					- In addition to this, the RNA then goes through a step called "**RNA Processing**". The **mRNA is "edited" before protein synthesis**.
-					  ![](../assets/unit-6/RNA.Processing.Diagram.Labeled.png)
+					  ![](../assets/unit-6/RNA.Processing.Diagram.Labeled.png){:height 270, :width 460}
 						- **Introns are removed**.
 						- **Exons are the remaining segments**.
 							- They are spliced together after the introns are removed.
-						- Lastly, a "**GTP cap**" is added to the 5\` end of the mRNA.
+							- A "**GTP cap**" is added to the 5\` end of the mRNA.
+								- This is to protect
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
