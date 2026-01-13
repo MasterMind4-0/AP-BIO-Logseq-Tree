@@ -147,7 +147,9 @@ alias:: Unit 6
 									- Similar to the GTP cap, the poly-A tail **protects the mRNA from degradation via enzyme**.
 									- It also **helps with binding proteins involved in translation**
 									- It lastly **aids in the export of the finished mRNA**.
-				-
+	- ### DNA Translation
+		- #### Pre-lesson
+			- [[Polypeptide]]s
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
