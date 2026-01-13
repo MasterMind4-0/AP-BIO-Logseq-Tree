@@ -126,10 +126,10 @@ alias:: Unit 6
 				  logseq.order-list-type:: number
 					- ![](../assets/unit-6/DNA.Transcription.Termination.png)
 					- **RNA polymerase reaches the terminator sequence and releases DNA and RNA**.
-					-
 					- #+BEGIN_TIP
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
+				- logseq.order-list-type:: number
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
