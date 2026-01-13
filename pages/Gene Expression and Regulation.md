@@ -135,6 +135,7 @@ alias:: Unit 6
 						- **Exons are the remaining segments**.
 							- They are spliced together after the introns are removed.
 							- A "**GTP cap**" is added to the 5\` end of the mRNA.
+							  ![](../assets/unit-6/RNA.Processing.)
 								- This is to protect
 - ---
 - ## Extra Resources
