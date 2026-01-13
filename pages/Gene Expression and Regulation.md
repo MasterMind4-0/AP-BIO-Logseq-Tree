@@ -89,7 +89,7 @@ alias:: Unit 6
 		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
 			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**" the DNA. It turns the double-stranded DNA to an indivudual single-stranded one.
 		- ![](../assets/unit-6/DNA.Replication.Primase.png){:height 270, :width 460}
-			- **Primase** creates RNA primers so DNA polymerase can bind.
+			- **Primase creates RNA primers** so DNA polymerase can bind
 	- ### DNA Transcription
 		- Three types of RNA
 		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
