@@ -149,14 +149,14 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- **Codons** are **three nucleotides sequences that code for specific amino acids**.
+			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded with a "**Genetic Code Chart**".
 					- You use the
 					- #+BEGIN_TIP
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
-			- The mRNA has codon pairs, tRNA will paired with these codons. The tRNA codons are called **anti-codons**.
+			- The mRNA has codons (*remember, three [[Nucleotide]] sequence), tRNA will paired with these codons. The tRNA codons are called **anti-codons**.
 			- Genetic Code Chart is for checking the R-group in a [[Protein]] that the tRNA will have.
 		- Steps
 			- mRNA (*from *)
