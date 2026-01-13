@@ -150,10 +150,11 @@ alias:: Unit 6
 	- ### DNA Translation
 		- #### Pre-lesson
 			- **Codons** are **three nucleotides sequences that code for specific amino acids**.
-				- Codons can be decoded with a "**Genetic Code Chart**"
+				- Codons can be decoded with a "**Genetic Code Chart**".
 					- #+BEGIN_TIP
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
+				- The Codon with UGA, UAA, ==UAG==
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
