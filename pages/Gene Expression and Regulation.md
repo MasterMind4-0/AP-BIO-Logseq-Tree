@@ -151,10 +151,12 @@ alias:: Unit 6
 		- #### Pre-lesson
 			- **Codons** are **three nucleotides sequences that code for specific amino acids**.
 				- Codons can be decoded with a "**Genetic Code Chart**".
+					- You use the
 					- #+BEGIN_TIP
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
+			- Genetic Code Chart is for checking the R-group in a protein
 		- Steps
 			- mRNA (*from *)
 			  logseq.order-list-type:: number
