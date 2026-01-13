@@ -156,7 +156,7 @@ alias:: Unit 6
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
-				-
+			- tRNA h
 			- Genetic Code Chart is for checking the R-group in a [[Protein]] that the tRNA will have.
 		- Steps
 			- mRNA (*from *)
