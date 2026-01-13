@@ -133,8 +133,7 @@ alias:: Unit 6
 						- **Introns are removed**.
 						- **Exons are the remaining segments**.
 							- They are spliced together after the introns are removed.
-							-
-- ---
+						- Lastly, a "**GTP cap**"---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
 - [Khan Academy Lessons](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation)
