@@ -155,7 +155,11 @@ alias:: Unit 6
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
-		- ####
+		- Steps
+			- mRNA (*from *)
+			  logseq.order-list-type:: number
+				- mRNA codon pairs with complementary tRNA anticodon
+				  logseq.order-list-type:: number
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
