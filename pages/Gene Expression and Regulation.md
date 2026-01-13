@@ -87,11 +87,10 @@ alias:: Unit 6
 			  You can remember topoisomerase position (*and therefore hopefully function*) by how topoisomerase starts with "**top**". And is therefore at the top (*the first*). 
 			  #+END_TIP
 		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
-<<<<<<< HEAD
+		  <<<<<<< HEAD
 			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**" the DNA. It turns the double-stranded DNA to an indivudual single-stranded one.
-	-
-=======
-			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**
+	- =======
+		- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**
 	- ### DNA Transcription
 		- Three types of RNA
 		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
@@ -132,7 +131,6 @@ alias:: Unit 6
 					- #+BEGIN_TIP
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
->>>>>>> b05d7db3fe86fc3b78db2d8d3572690beef3a418
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
