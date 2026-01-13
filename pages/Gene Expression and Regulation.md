@@ -88,7 +88,7 @@ alias:: Unit 6
 			  #+END_TIP
 		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
 			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**" the DNA. It turns the double-stranded DNA to an indivudual single-stranded one.
-		- ![](../asset/uni)
+		- ![](../assets/unit-6/DNA.Replication.primase.png)
 	- ### DNA Transcription
 		- Three types of RNA
 		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
