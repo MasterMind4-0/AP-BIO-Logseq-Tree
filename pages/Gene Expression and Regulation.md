@@ -91,8 +91,9 @@ alias:: Unit 6
 		- ![](../assets/unit-6/DNA.Replication.Primase.png){:height 270, :width 460}
 			- **Primase creates RNA primers** so DNA polymerase can bind.
 		- asd
-			- **DNA polymerase synthesizes the new strand (*in a 5\` ->*)
+			- **DNA polymerase synthesizes the new strand (*in a 5\` -> 3\`*)**
 	- ### DNA Transcription
+	  **Making mRNA from DNA**
 		- Three types of RNA
 		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
 			- **Messenger RNA (mRNA)**
