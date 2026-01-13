@@ -151,13 +151,13 @@ alias:: Unit 6
 		- #### Pre-lesson
 			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded into amino acids with a "**Genetic Code Chart**".
-					- You use the genetic code chart for decoding
-					- #+BEGIN_TIP
-					  You don't have to memorize this — thank *God*.
-					  #+END_TIP
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
-			- The mRNA has codons (*remember, three [[Nucleotide]] sequence), tRNA will paired with these codons. The tRNA codons are called **anti-codons**.
-			- Genetic Code Chart is for checking the R-group in a [[Protein]] that the tRNA will have.
+			- The mRNA has codons (*remember, three [[Nucleotide]] sequence*), tRNA will paired with these codons. The tRNA codons are called **anti-codons**.
+			- Genetic Code Chart is for checking the R-group in a [[Amino Acid]] that the tRNA will have.
+				-
+				- #+BEGIN_TIP
+				  You don't have to memorize this — thank *God*.
+				  #+END_TIP
 		- Steps
 			- mRNA (*from *)
 			  logseq.order-list-type:: number
