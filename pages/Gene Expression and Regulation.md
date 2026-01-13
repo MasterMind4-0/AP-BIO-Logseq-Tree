@@ -129,8 +129,9 @@ alias:: Unit 6
 					- #+BEGIN_TIP
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
-					- In addition to this, the RNA then goes through a step called "**RNA Processing**".
-						- The
+					- In addition to this, the RNA then goes through a step called "**RNA Processing**". The **mRNA is "edited" before protein synthesis**.
+						- Introns are removed.
+						- Exons are
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
