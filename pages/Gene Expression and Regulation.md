@@ -129,7 +129,8 @@ alias:: Unit 6
 					- #+BEGIN_TIP
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
-				- logseq.order-list-type:: number
+					- In addition to this, the RNA then goes through a step called "**RNA Processing**".
+						- The
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
