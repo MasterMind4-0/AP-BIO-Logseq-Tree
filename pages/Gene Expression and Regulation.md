@@ -80,13 +80,15 @@ alias:: Unit 6
 				  ==**Uracil**== basically just **replaces** Thymine.
 				  #+END_TIP
 	- ![](../assets/unit-6/DNA.Replication.Topoisomerase.png){:height 270, :width 460}
-		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the [[supercoil]]**. At
+		- **Topoisomerase** is an enzyme used during DNA replication, **it's function is "relaxing" the [[supercoil]]**.
 		  ![](../assets/unit-6/DNA.Replication.Topoisomerase.Coiled.Highlight.png){:height 242, :width 241}
+		  After it is relaxed, it can be unzipped in the next step.
 			- #+BEGIN_TIP
 			  You can remember topoisomerase position (*and therefore hopefully function*) by how topoisomerase starts with "**top**". And is therefore at the top (*the first*). 
 			  #+END_TIP
 		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
 			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**" the DNA. It turns the double-stranded DNA to an indivudual single-stranded one.
+		-
 	- ### DNA Transcription
 		- Three types of RNA
 		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
