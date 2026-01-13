@@ -149,8 +149,8 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- There are 20 amino acids, but only 4 different nucleotides
 			- **Codons** are **three nucleotides sequences that code for specific amino acids**.
+				- Codons can be decoded with a "**Genetic Code Chart**"
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
