@@ -107,7 +107,7 @@ alias:: Unit 6
 					- **Makes up ribosomes** (along with some other proteins).
 				- **Transfer RNA (tRNA)**
 					- **Brings amino acids to the ribosome** as specified by mRNA.
-		- Transcription Process
+		- ### RNA Transcription
 			- Transcription **occurs in the nucleus**.
 			- Steps
 				- Initiation
@@ -123,7 +123,7 @@ alias:: Unit 6
 					- RNA polymerase unzips DNA and adds nucleotides to the template strand (non-coding strand), again, in 5\` -> 3\`.
 						- The coding strand is identified as the strand that doesn't have the **RNA-DNA hybrid region** (*RNA and DNA in the interacting*).
 						  ![](../assets/unit-6/DNA.Transcription.Elongation.Highlighted.Coding.Strand.png)
-						  The highlighted blue is the coding strand. It's called a coding strand because the mRNA will be a replica of this coding strand.
+						  The highlighted blue is the coding strand. It's called a coding strand because the mRNA will be a replica of this coding strand. The mRNA will have a "code" (*data*) similar to the coding strand.
 						- The template strand is identified as the strand that **DOES** have the **RNA-DNA hybrid region**.
 						  ![](../assets/unit-6/DNA.Transcription.Elongation.Highlighted.Template.Strand.png)
 						  The highlighted in red is the RNA-DNA hybrid region that marks the template strand. **The template strand is the strand the RNA polymerase will use as a template to build the new mRNA strand**.
