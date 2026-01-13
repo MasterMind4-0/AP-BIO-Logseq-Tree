@@ -154,7 +154,7 @@ alias:: Unit 6
 					- #+BEGIN_TIP
 					  You don't have to memorize this — thank *God*.
 					  #+END_TIP
-				- The Codon with UGA, UAA, ==UAG==
+				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
