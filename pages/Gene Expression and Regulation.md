@@ -139,7 +139,9 @@ alias:: Unit 6
 									- This is to **protect the mRNA from degradation by enzymes**.
 									- It also **helps with ribosome binding during translation**.
 								- On the other end (*3\`*), **a "Poly-A"** (*A for adenine*) **tail is added**.
-									- Similar to the GTP cap, the
+									- Similar to the GTP cap, the poly-A tail **protects the mRNA from degradation via enzyme**.
+									- It also helps with binding proteins involved in translation
+									- However, it a
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
