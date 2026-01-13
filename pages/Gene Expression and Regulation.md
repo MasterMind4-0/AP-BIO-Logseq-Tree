@@ -149,7 +149,7 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- [[Polypeptide]]s
+			- There are 20 amino acids, but only 4 different nu
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
@@ -163,6 +163,7 @@ alias:: Unit 6
 	- [Mutations](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/mutations-ap/v/an-introduction-to-genetic-mutations)
 	- [Biotechnology](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/biotechnology/v/introduction-to-genetic-engineering)
 - DNA Replication
+  collapsed:: true
 	- DNA Replication Process
 		- https://youtu.be/Qqe4thU-os8
 		  {{video https://youtu.be/Qqe4thU-os8}}
