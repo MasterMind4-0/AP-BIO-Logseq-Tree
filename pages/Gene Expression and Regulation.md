@@ -136,7 +136,7 @@ alias:: Unit 6
 							- They are spliced together after the introns are removed.
 							- A "**GTP cap**" is added to the 5\` end of the mRNA.
 							  ![](../assets/unit-6/RNA.Processing.Finished.RNA.png)
-								- This is to protect the mRNA from degradation by enzymes
+								- This is to **protect the mRNA from degradation by enzymes**. It also **helps with ribosome binding during translation**.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
