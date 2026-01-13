@@ -94,18 +94,19 @@ alias:: Unit 6
 			- **DNA polymerase synthesizes the new strand (*in a 5\` -> 3\`*)**
 	- ### DNA Transcription
 	  **Making mRNA from DNA**
-		- Three types of RNA
-		  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
-			- **Messenger RNA (mRNA)**
-				- **Carries information for making proteins from DNA to ribosomes**.
-				- #+BEGIN_TIP
-				  Think of it as a photocopy of a book in a library. The book is DNA, which, for the sake of the analogy, let's us that it can't be removed from the library. You need to photocopy it to use it elsewhere (*like, the ribosomes*).
-				  #+END_TIP
-				- mRNA is **made of a segment of DNA**.
-			- **Ribosomal RNA (rRNA)**
-				- **Makes up ribosomes** (along with some other proteins).
-			- **Transfer RNA (tRNA)**
-				- **Brings amino acids to the ribosome** as specified by mRNA.
+		- #### Pre-Lesson
+			- Three types of RNA
+			  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
+				- **Messenger RNA (mRNA)**
+					- **Carries information for making proteins from DNA to ribosomes**.
+					- #+BEGIN_TIP
+					  Think of it as a photocopy of a book in a library. The book is DNA, which, for the sake of the analogy, let's us that it can't be removed from the library. You need to photocopy it to use it elsewhere (*like, the ribosomes*).
+					  #+END_TIP
+					- mRNA is **made of a segment of DNA**.
+				- **Ribosomal RNA (rRNA)**
+					- **Makes up ribosomes** (along with some other proteins).
+				- **Transfer RNA (tRNA)**
+					- **Brings amino acids to the ribosome** as specified by mRNA.
 		- Transcription Process
 			- Transcription **occurs in the nucleus**.
 			- Steps
