@@ -149,7 +149,8 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- tRNA
+			- ![](../assets/)
+			  tRNA is
 			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded into amino acids with a "**Genetic Code Chart**".
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
