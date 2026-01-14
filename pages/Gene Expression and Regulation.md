@@ -150,14 +150,13 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- ![](../assets/unit-6/tRNA.Model.png){:height 305, :width 254}
-			  tRNA, [mentioned before](((6965bdbd-bcee-4b24-ac78-9dd5a0c13abc))), has these three [[Nucleotide]] s attached to them. These three [[Nucleotide]] (***anti-codon***) will pair with a three [[Nucleotide]] sequence (***codon***)  in the mRNA.
-			- ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.png){:height 305, :width 254}
-			  tRNA can have many different combinations of [[Nucleotide]]s for their anti-codon. This allows them to pair with specific codons on the mRNA.
 			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded into amino acids with a "**Genetic Code Chart**".
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
-			- The mRNA has codons (*remember, three [[Nucleotide]] sequence*), tRNA will paired with these codons. The tRNA codons are called **anti-codons**.
+			- ![](../assets/unit-6/tRNA.Model.png){:height 305, :width 254}
+			  tRNA, [mentioned before](((6965bdbd-bcee-4b24-ac78-9dd5a0c13abc))), has these three [[Nucleotide]] s attached to them. These three [[Nucleotide]] (***anti-codon***) will pair with a three [[Nucleotide]] sequence (***codon***)  in the mRNA.
+				- ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.png){:height 305, :width 254}
+				  tRNA can have many different combinations of [[Nucleotide]]s for their anti-codon. This allows them to pair with specific codons on the mRNA.
 			- Genetic Code Chart is for checking the R-group in a [[Amino Acid]] that the tRNA will have.
 				-
 				- #+BEGIN_TIP
