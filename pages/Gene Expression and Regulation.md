@@ -151,9 +151,9 @@ alias:: Unit 6
 	- ### DNA Translation
 		- #### Pre-lesson
 			- ![](../assets/unit-6/tRNA.Model.png){:height 305, :width 254}
-			  tRNA, [mentioned before](((6965bdbd-bcee-4b24-ac78-9dd5a0c13abc))), has these three nucleotides attached to them. These three nucleotide (***anti-codon***) will pair with a three nucleotide sequence (***codon***)  in the mRNA.
+			  tRNA, [mentioned before](((6965bdbd-bcee-4b24-ac78-9dd5a0c13abc))), has these three [[Nucleotide]] s attached to them. These three [[Nucleotide]] (***anti-codon***) will pair with a three [[Nucleotide]] sequence (***codon***)  in the mRNA.
 			- ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.png){:height 305, :width 254}
-			  Every tRNA
+			  tRNA can have many different combinations of [[Nucleotide]] for their anti-codon.
 			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded into amino acids with a "**Genetic Code Chart**".
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
