@@ -68,6 +68,10 @@ alias:: Unit 6
 			  ![](../assets/unit-6/DNA.Replication.Without.New.Strand.Highlighted.Ends.png){:height 270, :width 460}
 			- Now, what I mean build 5\` to 3\` is that the new strand  (aka, the one)
 		- RNA
+			- Ribonucleic acid
+			- Single-stranded
+			- **Ribose sugars instead of deoxyribose**.
+			- Found **in and out of nucleus**.
 			- RNA [[Nucleotide]]s are a little different from DNAs.
 				- ==**Adenine**==
 				- ==**Guanine**==
@@ -150,7 +154,8 @@ alias:: Unit 6
 									- It lastly **aids in the export of the finished mRNA**.
 	- ### DNA Translation
 		- #### Pre-lesson
-			- **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
+			- ![](../assets/unit-6/mRNA.Codon.Diagram.png){:height 305, :width 254}
+			  **Codons** are **three [[Nucleotide]]s sequences that code for specific amino acids**.
 				- Codons can be decoded into amino acids with a "**Genetic Code Chart**".
 				- The polypeptide will stop at the codon ==**UGA**==, ==**UAA**==, ==**UAG**==.
 			- ![](../assets/unit-6/tRNA.Model.png){:height 305, :width 254}
@@ -162,11 +167,9 @@ alias:: Unit 6
 				- #+BEGIN_TIP
 				  You don't have to memorize this — thank *God*.
 				  #+END_TIP
-		- Steps
-			- mRNA (*from *)
-			  logseq.order-list-type:: number
-				- mRNA codon pairs with complementary tRNA anticodon
-				  logseq.order-list-type:: number
+		- mRNA attaches to a ribosome and the **translation always begins at AUG** on the mRNA. **AUG is the starting codon**. A tRNA with the corresponding anti-codon will latch on.
+		  ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.Labeled.png){:height 305, :width 254}
+		  This **tRNA will have a specific amino acid on the end**. These amino acids correspond with the tRNA anti-codon (*this is how the genetic code chart works*). So, the anti-codon of UAC for the tRNA will always have the amino acid met.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
