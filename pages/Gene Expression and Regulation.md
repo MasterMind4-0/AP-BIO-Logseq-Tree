@@ -170,6 +170,7 @@ alias:: Unit 6
 		- mRNA attaches to a ribosome and the **translation always begins at AUG** on the mRNA. **AUG is the starting codon**. A tRNA with the corresponding anti-codon will latch on.
 		  ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.Labeled.png){:height 305, :width 254}
 		  This **tRNA will have a specific amino acid on the end**. These amino acids correspond with the tRNA anti-codon (*this is how the genetic code chart works*). So, the anti-codon of UAC for the tRNA will always have the amino acid met.
+-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
