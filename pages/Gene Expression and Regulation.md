@@ -170,6 +170,35 @@ alias:: Unit 6
 		- mRNA attaches to a ribosome and the **translation always begins at AUG** on the mRNA. **AUG is the starting codon**. A tRNA with the corresponding anti-codon will latch on.
 		  ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.Labeled.png){:height 305, :width 254}
 		  This **tRNA will have a specific amino acid on the end**. These amino acids correspond with the tRNA anti-codon (*this is how the genetic code chart works*). So, the anti-codon of UAC for the tRNA will always have the amino acid met.
+- ## Gene Regulation
+- **Only fraction of gene is expressed ("turned on")**.
+	- #+BEGIN_TIP
+	  Gene expression is basically just a gene going through transcription and translation to make a protein.
+	  Therefore we know, when a gene isn't expressed, the gene does *not go* through transcription/translation which means a protein is not made.
+	  #+END_TIP
+- **Transcription factors are proteins that control transcription**.
+	- Activators and repressors are some examples.
+- This **regulation almost exclusively happens in the transcription step** and *not* the translation step.
+	- This is because why create mRNA (*which happens during transcription*) if you're not going to use it for creating proteins (*in the translation step*). It makes sense to block the whole process instead of the next step in the process.
+- ### Why are genes regulated?
+	- Genes are primarily regulated from expression because of three reasons:
+		- #### To Save Materials and Energy
+		  logseq.order-list-type:: number
+			- No point in creating a protein if you have no need for it. It's just wasted energy.
+		- #### Environmental Response
+		  logseq.order-list-type:: number
+			- For example, Himalayan rabbits' fur becomes white when exposed to cooler temperatures.
+		- #### Cell Differentiation in Development
+		  logseq.order-list-type:: number
+			- Stem cells turn to specialized cell types (e.g. muscle cells) during the cell's development.
+- ### Regulation in [Prokaryotic]([[Prokaryote]]) Organisms
+	- ![](../assets/unit-6/Operon.Diagram.Labeled.png)
+	- **Operons are clusters of structural genes under the control of a single promoter**.
+	- **Promoter are where RNA Polymerase binds**.
+	- **Operators are on/off switches for operons**.
+		- **Repressors** bind to the operator inhibiting it (*"turning it off"*).
+			- **This prevents transcription** and therefore the gene is not expressed.
+		- **Inducers** inhbit the repressors, preventing the repressors from inhibiting the
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
