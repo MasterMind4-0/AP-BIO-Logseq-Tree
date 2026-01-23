@@ -171,6 +171,9 @@ alias:: Unit 6
 		  ![](../assets/unit-6/tRNA.Paired.With.mRNA.Diagram.Labeled.png){:height 305, :width 254}
 		  This **tRNA will have a specific amino acid on the end**. These amino acids correspond with the tRNA anti-codon (*this is how the genetic code chart works*). So, the anti-codon of UAC for the tRNA will always have the amino acid met.
 - ## Gene Regulation
+- #+BEGIN_TIP
+  Pro tip: All cells have the same genes and DNA. Just some are expressed on some and others aren't on others.
+  #+END_TIP
 - **Only fraction of gene is expressed ("turned on")**.
 	- #+BEGIN_TIP
 	  Gene expression is basically just a gene going through transcription and translation to make a protein.
@@ -192,13 +195,24 @@ alias:: Unit 6
 		  logseq.order-list-type:: number
 			- Stem cells turn to specialized cell types (e.g. muscle cells) during the cell's development.
 - ### Regulation in [Prokaryotic]([[Prokaryote]]) Organisms
-	- ![](../assets/unit-6/Operon.Diagram.Labeled.png)
 	- **Operons are clusters of structural genes under the control of a single promoter**.
+	  ![](../assets/unit-6/Operon.Diagram.Labeled.png){:height 248, :width 748}
 	- **Promoter are where RNA Polymerase binds**.
 	- **Operators are on/off switches for operons**.
+	- The **regulatory gene produces the repressor** through mRNA.
 		- **Repressors** bind to the operator inhibiting it (*"turning it off"*).
 			- **This prevents transcription** and therefore the gene is not expressed.
-		- **Inducers** inhbit the repressors, preventing the repressors from inhibiting the
+		- Inducers inhbit the repressors, preventing the repressors from inhibiting the operator.
+			- **Inducers "turn off" repressors**.
+	- ### There are two prokaryotic operons you need to know
+		- #### lac Operon
+			- A operon that is by **default turned off** and **requires an inducer to activate**. The lac operon needs lactose (*which acts as the inducer*) to to deactivate the repressor and therefore have the operon on.
+- ## Eukaryotic Gene Regulation
+	- **NO OPERONS**: each gene is independently regulated
+	- **Activators** (*a type of transcription factor*) **bind to enhancers** far upstream of the gene.
+	- **DNA is folded over so enhancer region is near promoter**.
+	  ![](../assets/unit-6/Eukaryotic.Gene.Regulation.Folded.png)
+	-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
