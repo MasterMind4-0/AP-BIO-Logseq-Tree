@@ -219,6 +219,10 @@ alias:: Unit 6
 	- **DNA is folded over so enhancer region is near promoter**.
 	  ![](../assets/unit-6/Eukaryotic.Gene.Regulation.Folded.png){:height 270, :width 460}
 	- The main takeaway you need to know is that basically all genes are in all cells and that the presence of activators is what decides to express a gene.
+- ## Epigenetics
+	- Heritable phenotype changes that do not involve alterations in the DNA sequence. [Check out these resources](((697904f4-0291-4bea-8870-47c5a5064b15))).
+		- Genes are switched on or off through various methods and these changes are inheritable.
+	- Ways to enhance or restrict transcription through trauma or et certa.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
@@ -260,6 +264,14 @@ alias:: Unit 6
 			- Biotechnology
 		- [Unit test](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/test/gene-expression-and-regulation-unit-test?referrer=upsell)
 			- Entire unit
+- Epigenetics
+  id:: 697904f4-0291-4bea-8870-47c5a5064b15
+	- https://youtu.be/MD3Fc0XOjWk
+	  {{video https://youtu.be/MD3Fc0XOjWk}}
+	- https://youtu.be/dzSgER9CO98
+	  {{video https://youtu.be/dzSgER9CO98}}
+	- https://youtu.be/k50yMwEOWGU
+	  {{video https://youtu.be/k50yMwEOWGU}}
 - [[Mr. Novelly's "Extra Resources"]]
 - ## Sources
 - [^1]:https://openstax.org/books/biology/pages/14-3-basics-of-dna-replication
