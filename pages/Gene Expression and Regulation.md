@@ -204,15 +204,21 @@ alias:: Unit 6
 			- **This prevents transcription** and therefore the gene is not expressed.
 		- Inducers inhbit the repressors, preventing the repressors from inhibiting the operator.
 			- **Inducers "turn off" repressors**.
+		- **Co-repressors** enable the repressors, allowing them to inhibit the operator.
+			- **Co-repressors "turn off" operons** by turning on repressors.
 	- ### There are two prokaryotic operons you need to know
 		- #### lac Operon
-			- A operon that is by **default turned off** and **requires an inducer to activate**. The lac operon needs lactose (*which acts as the inducer*) to to deactivate the repressor and therefore have the operon on.
+		  ![](../assets/unit-6/Operon.lac.Enabled.png){:height 270, :width 460}
+			- A operon that is by **default turned off** (*called* ***inducible***) and **requires an inducer to activate**. The lac operon needs lactose (*which acts as the inducer*) to to deactivate the repressor and therefore have the operon on.
+		- #### trp Operon
+		  ![](../assets/unit-6/Operon.trp.Enabled.png){:height 270, :width 460}
+			- This operon is instead by **default turned on** (*called* ***repressible***). It's repressor is disabled by default and **needs an active co-repressor to deactivate**. The trp operon uses **Tryptophan as a co-repressor** (*meaning that the tryptophan binds to the repressor to activate it*). When the repressor becomes active because of tryptophan, it disables the operon (*"turns off"*).
 - ## Eukaryotic Gene Regulation
 	- **NO OPERONS**: each gene is independently regulated
 	- **Activators** (*a type of transcription factor*) **bind to enhancers** far upstream of the gene.
 	- **DNA is folded over so enhancer region is near promoter**.
-	  ![](../assets/unit-6/Eukaryotic.Gene.Regulation.Folded.png)
-	-
+	  ![](../assets/unit-6/Eukaryotic.Gene.Regulation.Folded.png){:height 270, :width 460}
+	- The main takeaway you need to know is that basically all genes are in all cells and that the presence of activators is what decides to express a gene.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
