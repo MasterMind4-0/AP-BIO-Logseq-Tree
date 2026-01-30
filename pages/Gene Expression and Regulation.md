@@ -220,9 +220,73 @@ alias:: Unit 6
 	  ![](../assets/unit-6/Eukaryotic.Gene.Regulation.Folded.png){:height 270, :width 460}
 	- The main takeaway you need to know is that basically all genes are in all cells and that the presence of activators is what decides to express a gene.
 - ## Epigenetics
+  id:: 697903e2-ccda-426d-9675-d0fe9ecf80be
 	- Heritable phenotype changes that do not involve alterations in the DNA sequence. [Check out these resources](((697904f4-0291-4bea-8870-47c5a5064b15))).
 		- Genes are switched on or off through various methods and these changes are inheritable.
 	- Ways to enhance or restrict transcription through trauma or et certa.
+- ## Mutations
+	- A mutation is a permanent change in a DNA sequence.
+		- This is the OPPOSITE of [Epigenetics](((697903e2-ccda-426d-9675-d0fe9ecf80be))) (*[Epigenetics](((697903e2-ccda-426d-9675-d0fe9ecf80be))) do not change DNA sequence*)
+	- Mutations may be beneficial, detrimental, or neutral (no effect on organism's fitness).
+	- **Only mutations in [[Gamete]]s or gamete-producing germ cells are heritable to off-spring**.
+	- ### Errors in Mutations
+		- Errors in DNA replication, transcription, or translation.
+		- **Mutagens**: **physical or chemical agents that cause mutations**
+			- Some examples:
+				- Pesticides
+				  logseq.order-list-type:: number
+				- Radiation
+				  logseq.order-list-type:: number
+				- Pollution
+				  logseq.order-list-type:: number
+				- Tobacco smoke
+				  logseq.order-list-type:: number
+				- Processed foods
+				  logseq.order-list-type:: number
+	- ### Point/Substitution Mutations
+		- A single nucleotide is mutated.
+			- Example: Sick Cell Anemia
+				- ==A== becomes ==T==.
+		- **Silent mutations do not change the amino acid**.
+			- Some codons relate to the same amino acids.
+		- **Nonsense mutations change amino acids to a STOP codon**.
+		- **Missense mutations change the amino acids to a different amino acid**.
+			- Two kinds of missense mutations:
+				- **Conservative**: same properties compared to the original amino acid (e.g. hydrophobic).
+				- **Non-conservative**: different properties compared to the original amino acid.
+	- ### Frameshift Mutations
+		- **Caused by either a deletion or an insertion**.
+		- Entire "reading frame" is shifted.
+		- Multiple amino acids affected.
+		- The best case scenario is either a insertion or deletion of multiple of three nucleotides.
+- ## Bio Tech
+	- Methods of analyzing or manipulating genetic information (DNA/RNA).
+	- Specific examples:
+		- Bacterial Transformation
+		  logseq.order-list-type:: number
+		- PCR
+		  logseq.order-list-type:: number
+		- Gel Electrophoresis
+		  logseq.order-list-type:: number
+		- DNA Sequencing
+		  logseq.order-list-type:: number
+	- ### Bacterial Transformation
+		- Bacteria can absorb DNA from their environment and incorporate it into their own genome.
+			- Can speed up evolution — more variation
+			- Directly acquire genes.
+				- #+BEGIN_TIP
+				  In PvE FPS's you kill players and are able to pick up their gear to better youself.
+				  In life bacteria can pick up DNA to better themselves
+				  #+END_TIP
+		- Conjugation
+	- ### Restriction Enzymes
+		- ![](../assets/unit-6)
+		- Enzymes that cut DNA fragments at specific sequences (*restriction sites*).
+		- #+BEGIN_TIP
+		  "Genetic scissors"
+		  #+END_TIP
+		- Evolved in bacteria to destroy DNA of invading viruses.
+		- DNA ligase are then used to "glue" the matching ends together.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
