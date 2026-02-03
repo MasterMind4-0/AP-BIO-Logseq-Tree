@@ -16,13 +16,14 @@ alias:: Unit 6
 	- ==**Thymine**== (*theye-meen*)
 	- Of these four bases, two are **purine** and two others are **pyrimidines**.
 		- ==**Adenine**== and ==**Guanine**== are **purine**.
+			- **Purines have two rings**.
 			- id:: 695c9f7b-4c93-40f3-b28f-dc94b588b0c7
 			  #+BEGIN_TIP
 			  To recall ==**Adenine**== and ==**Guanine**== as purine — think of their initials: **AG**. AG (really, "Ag") is known as [silver](https://en.wikipedia.org/wiki/Silver) in the periodic table.
-			  
-			  Purines also have two rings
+			  *"Ag (silver) is pure." -> "A and G are purines."*
 			  #+END_TIP #card
-				- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
+		- ==**Cytosine**== and ==**Thymine**== are **pyrimidines**.
+			- **Pyrimidines have one ring**.
 - ## DNA Strands
 	- ![](../assets/unit-6/Labeled.DNA.Helix.png){:height 270, :width 460}
 	- Phosphate deoxyribose backbone
@@ -77,6 +78,7 @@ alias:: Unit 6
 				- ==**Guanine**==
 				- ==**Cytosine**==
 				- ==**Uracil**==
+					- Just like ==**Thymine**==,  ==**Uracil**== **is a pyrimidine**.
 			- These [[Nucleotide]]s are paired also very similarly.
 				- ==**Cytosine**== -> ==**Guanine**==
 				- ==**Adenine**== -> ==**Uracil**==
