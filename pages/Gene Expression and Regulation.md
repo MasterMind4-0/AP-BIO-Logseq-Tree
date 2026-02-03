@@ -272,6 +272,7 @@ alias:: Unit 6
 		  logseq.order-list-type:: number
 		- DNA Sequencing
 		  logseq.order-list-type:: number
+	- Plasmid is a separate smaller group of genes from the chromosomes in a bacteria
 	- ### Bacterial Transformation
 		- Bacteria can absorb DNA from their environment and incorporate it into their own genome.
 			- Can speed up evolution — more variation
@@ -280,15 +281,62 @@ alias:: Unit 6
 				  In PvE FPS's you kill players and are able to pick up their gear to better youself.
 				  In life bacteria can pick up DNA to better themselves
 				  #+END_TIP
-		- Conjugation
+		- Replacing the plasmid
+		- **Conjugation is bacteria directly transferring gene**.
+		- **Transduction is injecting genes (e.g. viruses)**.
 	- ### Restriction Enzymes
-		- ![](../assets/unit-6)
+		- ![](../assets/unit-6/Restriction.Enzymes.Example.png){:height 270, :width 460}
 		- Enzymes that cut DNA fragments at specific sequences (*restriction sites*).
 		- #+BEGIN_TIP
 		  "Genetic scissors"
 		  #+END_TIP
 		- Evolved in bacteria to destroy DNA of invading viruses.
-		- DNA ligase are then used to "glue" the matching ends together.
+		- DNA ligase are then used to "glue" the matching ends (*"sticky ends"*) together.
+	- ### Polymerase Chain Reaction
+		- Used to amplify small amounts of DNA so that you have a large enough sample to use.
+			- "Making more DNA". basically
+		- Exponential replication of specific DNA fragments
+			- Cut by restriction enzymes
+		- What happens (*in steps*):
+			- **Denaturation**
+			  logseq.order-list-type:: number
+				- Separate DNA strand with heat (*break the [[H-bond]]*).
+				  logseq.order-list-type:: number
+					- Helicase does the same thing (*break [[H-bond]]s*). Here we are using heat instead though.
+					  logseq.order-list-type:: number
+			- **Annealing**
+			  logseq.order-list-type:: number
+				- Cool the temperature and add primers
+				  logseq.order-list-type:: number
+					- You cool it down so [[H-bond]] can form between primer and DNA.
+					  logseq.order-list-type:: number
+			- **Elongation**
+			  logseq.order-list-type:: number
+				- **Taq polymerase** *(****heat-tolerant version of DNA polymerase****)* adds complimentary nucleotides to the template strand, replicating the DNA.
+				  logseq.order-list-type:: number
+					- Literally what normal DNA polymerase does except taq polymerase can withstand the hotter temperatures this is occurring in.
+					  logseq.order-list-type:: number
+	- ### Gel Electrophoresis
+		- Method of comparing samples of RNA or RNA.
+		- Separate segments based on size (*length*) and charge.
+		- Each sample creates its own unique "DNA fingerprint".
+		- What happens (*in steps*):
+			- Cut DNA/RNA samples into segments using the same restriction enzymes.
+			  logseq.order-list-type:: number
+				- Different DNA/RNA samples will produce different fragments.
+				  logseq.order-list-type:: number
+			- Cut DNA/RNA samples are loaded into separate wells in an agarose gel block.
+			  logseq.order-list-type:: number
+				- A DNA ladder with known fragment sizes can be used as a standard to compare samples against.
+				  logseq.order-list-type:: number
+			- An electric current is passed through the chamber and negatively charged DNA/RNA moves toward the positive end.
+			  logseq.order-list-type:: number
+				- Smaller/more negatively charged molecules move faster/farther.
+				  logseq.order-list-type:: number
+					- Because smaller things are less affected by the gel's resistance.
+					  logseq.order-list-type:: number
+			- Completed gel is stained so bands are visible and samples are compared.
+			  logseq.order-list-type:: number
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
