@@ -317,7 +317,7 @@ alias:: Unit 6
 					- Literally what normal DNA polymerase does except taq polymerase can withstand the hotter temperatures this is occurring in.
 					  logseq.order-list-type:: number
 	- ### Gel Electrophoresis
-		- Method of comparing samples of RNA or RNA.
+		- Method of comparing samples of DNA or RNA.
 		- Separate segments based on size (*length*) and charge.
 		- Each sample creates its own unique "DNA fingerprint".
 		- What happens (*in steps*):
@@ -380,6 +380,7 @@ alias:: Unit 6
 			- Entire unit
 - Epigenetics
   id:: 697904f4-0291-4bea-8870-47c5a5064b15
+  collapsed:: true
 	- https://youtu.be/MD3Fc0XOjWk
 	  {{video https://youtu.be/MD3Fc0XOjWk}}
 	- https://youtu.be/dzSgER9CO98
