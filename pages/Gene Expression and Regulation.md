@@ -68,12 +68,12 @@ alias:: Unit 6
 			- We had a strand going from 5\` here (*at the red*) to 3\` over here (*at blue*).
 			  ![](../assets/unit-6/DNA.Replication.Without.New.Strand.Highlighted.Ends.png){:height 270, :width 460}
 			- Now, what I mean build 5\` to 3\` is that the new strand  (aka, the one)
-		- RNA
+		- [[RNA]]
 			- Ribonucleic acid
 			- Single-stranded
 			- **Ribose sugars instead of deoxyribose**.
 			- Found **in and out of nucleus**.
-			- RNA [[Nucleotide]]s are a little different from DNAs.
+			- [[RNA]]  [[Nucleotide]]s are a little different from DNAs.
 				- ==**Adenine**==
 				- ==**Guanine**==
 				- ==**Cytosine**==
@@ -95,23 +95,23 @@ alias:: Unit 6
 		- ![](../assets/unit-6/DNA.Replication.Helicase.png){:height 270, :width 460}
 			- **Helicase** is another enzyme. This one is resonsible for **"unzipping**" or "**uncoiling**" the DNA. It turns the double-stranded DNA to an indivudual single-stranded one.
 		- ![](../assets/unit-6/DNA.Replication.Primase.png){:height 270, :width 460}
-			- **Primase creates RNA primers** so DNA polymerase can bind.
+			- **Primase creates [[RNA]] primers** so DNA polymerase can bind.
 		- asd
 			- **DNA polymerase synthesizes the new strand (*in a 5\` -> 3\`*)**
 	- ### DNA Transcription
 	  **Making mRNA from DNA**
 		- #### Pre-Lesson
-			- Three types of RNA
-			  **REMEMBER: RNA HAS ==URACIL== INSTEAD OF ==THYMINE==**
-				- **Messenger RNA (mRNA)**
+			- Three types of [[RNA]] 
+			  **REMEMBER: [[RNA]]  HAS ==URACIL== INSTEAD OF ==THYMINE==**
+				- **Messenger [[RNA]]  (mRNA)**
 					- **Carries information for making proteins from DNA to ribosomes**.
 					- #+BEGIN_TIP
 					  Think of it as a photocopy of a book in a library. The book is DNA, which, for the sake of the analogy, let's us that it can't be removed from the library. You need to photocopy it to use it elsewhere (*like, the ribosomes*).
 					  #+END_TIP
 					- mRNA is **made of a segment of DNA**.
-				- **Ribosomal RNA (rRNA)**
+				- **Ribosomal [[RNA]]  (rRNA)**
 					- **Makes up ribosomes** (along with some other proteins).
-				- **Transfer RNA (tRNA)**
+				- **Transfer [[RNA]]  (tRNA)**
 				  id:: 6965bdbd-bcee-4b24-ac78-9dd5a0c13abc
 					- **Brings amino acids to the ribosome** as specified by mRNA.
 		- ### RNA Transcription
@@ -128,20 +128,20 @@ alias:: Unit 6
 				  logseq.order-list-type:: number
 					- ![](../assets/unit-6/DNA.Transcription.Elongation.png)
 					- RNA polymerase unzips DNA and adds nucleotides to the template strand (non-coding strand), again, in 5\` -> 3\`.
-						- The coding strand is identified as the strand that doesn't have the **RNA-DNA hybrid region** (*RNA and DNA in the interacting*).
+						- The coding strand is identified as the strand that doesn't have the **[[RNA]]-[[DNA]] hybrid region** (*[[RNA]] and [[DNA]] in the interacting*).
 						  ![](../assets/unit-6/DNA.Transcription.Elongation.Highlighted.Coding.Strand.png)
 						  The highlighted blue is the coding strand. It's called a coding strand because the mRNA will be a replica of this coding strand. The mRNA will have a "code" (*data*) similar to the coding strand.
-						- The template strand is identified as the strand that **DOES** have the **RNA-DNA hybrid region**.
+						- The template strand is identified as the strand that **DOES** have the **[[RNA]]-[[DNA]] hybrid region**.
 						  ![](../assets/unit-6/DNA.Transcription.Elongation.Highlighted.Template.Strand.png)
-						  The highlighted in red is the RNA-DNA hybrid region that marks the template strand. **The template strand is the strand the RNA polymerase will use as a template to build the new mRNA strand**.
+						  The highlighted in red is the [[RNA]]-[[DNA]] hybrid region that marks the template strand. **The template strand is the strand the RNA polymerase will use as a template to build the new mRNA strand**.
 				- Termination
 				  logseq.order-list-type:: number
 					- ![](../assets/unit-6/DNA.Transcription.Termination.png)
-					- **RNA polymerase reaches the terminator sequence and releases DNA and RNA**.
+					- **RNA polymerase reaches the terminator sequence and releases DNA and [[RNA]]**.
 					- #+BEGIN_TIP
 					  The "**terminator sequence**" can be thought as the stopping point. You can also remember it's name by the word "*terminator*".
 					  #+END_TIP
-					- In addition to this, the RNA then goes through a step called "**RNA Processing**". The **mRNA is "edited" before protein synthesis**.
+					- In addition to this, the [[RNA]] then goes through a step called "**RNA Processing**". The **mRNA is "edited" before protein synthesis**.
 					  ![](../assets/unit-6/RNA.Processing.Diagram.Labeled.png){:height 270, :width 460}
 						- **Introns are removed**.
 						- **Exons are the remaining segments**.
@@ -199,7 +199,7 @@ alias:: Unit 6
 - ### Regulation in [Prokaryotic]([[Prokaryote]]) Organisms
 	- **Operons are clusters of structural genes under the control of a single promoter**.
 	  ![](../assets/unit-6/Operon.Diagram.Labeled.png){:height 248, :width 748}
-	- **Promoter are where RNA Polymerase binds**.
+	- **Promoter are where [[RNA]] Polymerase binds**.
 	- **Operators are on/off switches for operons**.
 	- The **regulatory gene produces the repressor** through mRNA.
 		- **Repressors** bind to the operator inhibiting it (*"turning it off"*).
@@ -262,7 +262,7 @@ alias:: Unit 6
 		- Multiple amino acids affected.
 		- The best case scenario is either a insertion or deletion of multiple of three nucleotides.
 - ## Bio Tech
-	- Methods of analyzing or manipulating genetic information (DNA/RNA).
+	- Methods of analyzing or manipulating genetic information (DNA/[[RNA]]).
 	- Specific examples:
 		- Bacterial Transformation
 		  logseq.order-list-type:: number
@@ -317,19 +317,19 @@ alias:: Unit 6
 					- Literally what normal DNA polymerase does except taq polymerase can withstand the hotter temperatures this is occurring in.
 					  logseq.order-list-type:: number
 	- ### Gel Electrophoresis
-		- Method of comparing samples of DNA or RNA.
+		- Method of comparing samples of DNA or [[RNA]].
 		- Separate segments based on size (*length*) and charge.
 		- Each sample creates its own unique "DNA fingerprint".
 		- What happens (*in steps*):
 			- Cut DNA/RNA samples into segments using the same restriction enzymes.
 			  logseq.order-list-type:: number
-				- Different DNA/RNA samples will produce different fragments.
+				- Different DNA/[[RNA]] samples will produce different fragments.
 				  logseq.order-list-type:: number
-			- Cut DNA/RNA samples are loaded into separate wells in an agarose gel block.
+			- Cut DNA/[[RNA]] samples are loaded into separate wells in an agarose gel block.
 			  logseq.order-list-type:: number
 				- A DNA ladder with known fragment sizes can be used as a standard to compare samples against.
 				  logseq.order-list-type:: number
-			- An electric current is passed through the chamber and negatively charged DNA/RNA moves toward the positive end.
+			- An electric current is passed through the chamber and negatively charged DNA/[[RNA]] moves toward the positive end.
 			  logseq.order-list-type:: number
 				- Smaller/more negatively charged molecules move faster/farther.
 				  logseq.order-list-type:: number
@@ -367,9 +367,9 @@ alias:: Unit 6
 - Test/Quiz Material
 	- Khan
 		- [Quiz 1](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-1?referrer=upsell)
-			- DNA and RNA structures
+			- DNA and [[RNA]] structures
 			- DNA Replication
-			- Transcription and RNA processing
+			- Transcription and [[RNA]] processing
 		- [Quiz 2](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/quiz/gene-expression-and-regulation-quiz-2)
 			- Translation
 			- Regulation of gene expression and cell specialization
