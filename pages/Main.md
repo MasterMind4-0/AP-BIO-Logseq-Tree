@@ -5,6 +5,7 @@
 	- Lastly, look at the "***Extra Resources***" section for some extra stuff, useful links, and the .pdf file of the units slideshows (those ones that are shown during Mr. Novelly's classes). It also has a link to [[Mr. Novelly's "Extra Resources"]].
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
+- [[Natural Selection]] - Unit 7
 - [[Gene Expression and Regulation]] - Unit 6
 - [[Unit 5]] - Unit 5
 - [[Unit 4]] - Unit 4
