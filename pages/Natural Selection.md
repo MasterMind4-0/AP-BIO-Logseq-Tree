@@ -37,15 +37,23 @@ alias:: Unit 7
   ==***Evolution is a change in population in allele frequencies over time***==.
   #+END_WARNING
 - # 5 Agents of Evolutionary Change
+	- Changes
 	- ## Mutation
 		- Random mutations.
-		- Changes
 	- ## Gene Flow
 		- Certain genes freuqncyes can be
 	- ## Non-random mating
 		- "Sexual Selection"
 	- ## Genetic Drift
-		- Similar
+		- Random changes in allele frequencies. For example, some brown frogs from a green–brown frog population. **However**, they didn't die from natural selection — but just randomly.
+		- Two types:
+			- ### Bottleneck Effect
+				- Reducation in genetic diversity from popluation reduction.
+					- For example, a wildfire killed a lot of a population leaving a small gene pool behind.
+				- Smaller populations are susceptible to this.
+			- ### Founder Effect
+				- Small population of individuals leave with a different genetic composition from parent population.
+				- Lower genetic diversity in new population.
 - # Hardy- Weinberg Equilibrium
 	- Model for describing and predicting allele frequencies
 	- Conditions to be equilibrium (***not evolving***):
@@ -72,7 +80,22 @@ alias:: Unit 7
 			  logseq.order-list-type:: number
 			- Plug in
 			  logseq.order-list-type:: number
-	-
+	- ## Hardy-Weinberg Chi-Square
+		- Used to test if two objects are in Hardy-Weinberg equilibrium.
+		- Your expected multiple by 50
+		- Is always 1 degree of freedom
+		- If null hypothesis fails to be rejected, the population is then in Hardy-Weinberg equilibrium.
+			- Opposite: if null hypothesis fails, the population is not in hardy
+	- Gradualism: Slow, steady change
+	- Punctuated equilibrium: Long periods of stability interrupted by quick change.
+	- Distantly related species can evolve similar adaptations.
+		- Result of similar environmental pressures.
+	- ### Convergent Evolution
+		- Analogous Structures
+			- Ex. Webbed feet, wings
+		- Different ancestors, same environment, same adaptations
+	- ### Divergent Evolution
+		- Inherited from a common ancestor.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
