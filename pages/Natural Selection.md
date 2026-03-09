@@ -90,12 +90,43 @@ alias:: Unit 7
 	- Punctuated equilibrium: Long periods of stability interrupted by quick change.
 	- Distantly related species can evolve similar adaptations.
 		- Result of similar environmental pressures.
-	- ### Convergent Evolution
+	- ## Convergent Evolution
 		- Analogous Structures
 			- Ex. Webbed feet, wings
-		- Different ancestors, same environment, same adaptations
-	- ### Divergent Evolution
-		- Inherited from a common ancestor.
+		- **Different ancestors, same environment, same adaptations**.
+	- ## Divergent Evolution
+		- **Inherited from a common ancestor**.
+		- These can be modified by the environmental pressures, but still are devolved from a single ancestor.
+	- ## Vestigial Structures
+		- Remnants of once useful structures and organs.
+			- #+BEGIN_TIP
+			  Wisdom teeth were once useful for chewing before food was cooked. Now, they are unneeded and even annoying.
+			  #+END_TIP
+		- Have lost much or all of their functions.
+		- Typically reduced and eventually eliminated.
+	- # Evidence of Evolution
+		- ## Embryology
+			- Similarities in the patterns of embryological development.
+				- Evidence for common descent.
+		- ## Genetics and Molecular Biology
+			- Universal genetic code (DNA)
+			- Same biochemical processes
+				- Transcription, translation, cell division, etc.
+			- More closely related organisms have more similar DNA.
+			- Common genes and proteins.
+	- ## Continuing Evolution
+		- Evolutionary change is seen over the course of many generations.
+		- Mostly a very long process that is difficult to observe.
+			- Short generation times in bacteria and insects make it easier to observe.
+		- Pesticide and antibiotic resistance are observable examples.
+	- # Phylogenetic Trees and Cladograms
+		- Both show evolutionary relationships (phylogeny).
+		- Phylogramsa are proportional to time.
+		- ## Cladograms
+			- Occurs at nodes (branching points)
+				- Represents the last common ancestor of descendants that follow.
+		- ## Shared Derived Characters
+			- If you are familiar with namespaces, you may know that food:fruit:apple
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
