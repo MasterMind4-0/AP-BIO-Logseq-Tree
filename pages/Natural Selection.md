@@ -125,8 +125,36 @@ alias:: Unit 7
 		- ## Cladograms
 			- Occurs at nodes (branching points)
 				- Represents the last common ancestor of descendants that follow.
+			- The closest related things are the things with the recent common ancestor.
 		- ## Shared Derived Characters
 			- If you are familiar with namespaces, you may know that food:fruit:apple
+	- # Speciation
+		- One species diverges into two distinct species
+		- **Species -> population able to interbreed and produce fertile offspring.**
+		  id:: 69b05675-ef54-426c-83e4-2774185b0425
+			- Some flaws though, wolfs can breed with dogs despite being different species.
+		- ## Allopatric Speciation
+			- Geographic barrier isolates gene pool
+			- Isolates population mutate and evolve differently.
+			- If the barrier were removed they could no longer breed
+				- This means a there is a new species by [definition](((69b05675-ef54-426c-83e4-2774185b0425))).
+		- ## Sympatric Speciation
+			- Non-geographic gene pool isolation.
+			- One type: behavioral
+				- Differences in courtship rituals, communication, or other behaviors that prevent mating.
+			- ### Polyploidy
+				- Errors during sex cell production can cause *polyploidy* (***multiple sets of chromosomes***).
+					- Common in plants
+			- ### Temporal Isolation
+				- Species reproduce at different times.
+					- No longer interbreed because different breeding seasons -> gene pools aren't mixed from
+				-
+	- # Prezygotic v. Postzygotic
+		- Prezygotic -> before zygote
+		- Postzygotic -> after zygote
+			- Sometimes zygote aborts, etc — anything that makes it so that a mating occurs, but offspring is not present.
+		-
+		-
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
