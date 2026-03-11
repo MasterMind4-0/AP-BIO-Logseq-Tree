@@ -159,3 +159,4 @@ alias:: Unit 7
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
 - [[Mr. Novelly's "Extra Resources"]]
+- When studying or trying to understand cladograms, try to do lots of worksheets and also practice with a complete one by "rotating" by the nodes to observe the relations despite being moved around.
