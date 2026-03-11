@@ -54,7 +54,7 @@ alias:: Unit 7
 			- ### Founder Effect
 				- Small population of individuals leave with a different genetic composition from parent population.
 				- Lower genetic diversity in new population.
-- # Hardy- Weinberg Equilibrium
+- # Hardy-Weinberg Equilibrium
 	- Model for describing and predicting allele frequencies
 	- Conditions to be equilibrium (***not evolving***):
 		- Large population size
@@ -129,6 +129,7 @@ alias:: Unit 7
 		- ## Shared Derived Characters
 			- If you are familiar with namespaces, you may know that food:fruit:apple
 	- # Speciation
+	  id:: 1c5b809f-642c-4de9-969c-64a68641414f
 		- One species diverges into two distinct species
 		- **Species -> population able to interbreed and produce fertile offspring.**
 		  id:: 69b05675-ef54-426c-83e4-2774185b0425
@@ -153,8 +154,27 @@ alias:: Unit 7
 		- Prezygotic -> before zygote
 		- Postzygotic -> after zygote
 			- Sometimes zygote aborts, etc — anything that makes it so that a mating occurs, but offspring is not present.
-		-
-		-
+	- # Types of Selection
+		- Can lead to [speciation](((1c5b809f-642c-4de9-969c-64a68641414f))).
+		- ## Directional Selection
+			- **For**: One extreme trait
+			- **Against**: The opposite extreme trait
+		- ## Stabilizing Selection
+			- **For**: Moderate trait
+			- **Against**: Both extremes traits
+		- ## Disruptive Selection
+			- **For**: Both extremes traits
+			- **Against**: Moderate trait
+	- # Miller-Urey Experiment
+		- Simulated conditions on early earth.
+		- **Goal**: See if organic molecules can assemble themselves.
+		- **Ingredients**: Water, methane, ammonia, hydrogen.
+			- **No oxygen**
+			- Added heat and sparks of electricity.
+		- **Outcome**: Produced variety of organic compounds that are the building blocks of life.
+			- [[Nucleotide]]s, amino acids, etc were developed.
+	- # RNA World Hypothesis
+		- RNA could have been the earliest genetic material.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
