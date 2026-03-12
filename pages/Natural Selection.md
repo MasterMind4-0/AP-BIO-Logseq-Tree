@@ -38,13 +38,13 @@ alias:: Unit 7
   #+END_WARNING
 - # 5 Agents of Evolutionary Change
 	- Changes
-	- ## Mutation
+	- ## 1. Mutation
 		- Random mutations.
-	- ## Gene Flow
+	- ## 2. Gene Flow
 		- Certain genes freuqncyes can be
-	- ## Non-random mating
+	- ## 3. Non-random mating
 		- "Sexual Selection"
-	- ## Genetic Drift
+	- ## 4. Genetic Drift
 		- Random changes in allele frequencies. For example, some brown frogs from a green–brown frog population. **However**, they didn't die from natural selection — but just randomly.
 		- Two types:
 			- ### Bottleneck Effect
@@ -54,13 +54,18 @@ alias:: Unit 7
 			- ### Founder Effect
 				- Small population of individuals leave with a different genetic composition from parent population.
 				- Lower genetic diversity in new population.
+	- ## 5. Natural Selection
 - # Hardy-Weinberg Equilibrium
 	- Model for describing and predicting allele frequencies
 	- Conditions to be equilibrium (***not evolving***):
 		- Large population size
+			- Small populations can change more drastically.
 		- No migration (*gene flow*)
+			- Gene flow affects allele frequencies.
 		- No mutations
+			- Mutations change allele frequencies.
 		- Random mating
+			- Bias would make certain traits more present and other not. Leading to bias allele frequency changes.
 		- No natural (*or artificial*) selection
 	- **Because all/most of these occur, we are always evolving**.
 	- If only 2 alleles for a trait in population then...
