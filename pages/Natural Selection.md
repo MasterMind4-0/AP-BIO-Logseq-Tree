@@ -41,7 +41,7 @@ alias:: Unit 7
 	- ## 1. Mutation
 		- Random mutations.
 	- ## 2. Gene Flow
-		- Certain genes freuqncyes can be
+		- Certain genes frequencies can be
 	- ## 3. Non-random mating
 		- "Sexual Selection"
 	- ## 4. Genetic Drift
@@ -146,11 +146,11 @@ alias:: Unit 7
 				- This means a there is a new species by [definition](((69b05675-ef54-426c-83e4-2774185b0425))).
 		- ## Sympatric Speciation
 			- Non-geographic gene pool isolation.
-			- One type: behavioral
+			- ### Behavioral
 				- Differences in courtship rituals, communication, or other behaviors that prevent mating.
 			- ### Polyploidy
 				- Errors during sex cell production can cause *polyploidy* (***multiple sets of chromosomes***).
-					- Common in plants
+					- Common in plants.
 			- ### Temporal Isolation
 				- Species reproduce at different times.
 					- No longer interbreed because different breeding seasons -> gene pools aren't mixed from
