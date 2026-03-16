@@ -1,7 +1,11 @@
 alias:: Unit 7
 
 - # Main Concepts
--
+- # Evidence of Evolution
+	- {{embed ((69af0568-91fc-47ff-8c15-264c18904d31))}}
+	  logseq.order-list-type:: number
+	- {{embed ((69af05ba-694a-4c52-90a5-1e4bc00632e4))}}
+	  logseq.order-list-type:: number
 - ---
 - # Notes
 - Before Charles Darwin
@@ -108,9 +112,11 @@ alias:: Unit 7
 		- These can be modified by the environmental pressures, but still are devolved from a single ancestor.
 	- # Evidence of Evolution
 		- ## Embryology
+		  id:: 69af0568-91fc-47ff-8c15-264c18904d31
 			- Similarities in the patterns of embryological development.
 				- Evidence for common descent.
 		- ## Genetics and Molecular Biology
+		  id:: 69af05ba-694a-4c52-90a5-1e4bc00632e4
 			- Universal genetic code (DNA)
 			- Same biochemical processes
 				- Transcription, translation, cell division, etc.
