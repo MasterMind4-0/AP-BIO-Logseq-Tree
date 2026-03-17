@@ -31,9 +31,6 @@ alias:: Unit 7
 		- #+BEGIN_TIP
 		  Only populations, not individuals, can evolve.
 		  #+END_TIP
-		- #+BEGIN_TIP
-		  Survival of the fittest.
-		  #+END_TIP
 	- ### Environmental Pressures
 		- Different environments have different selective pressures.
 			- Biotic factors like disease or predators.
@@ -104,7 +101,6 @@ alias:: Unit 7
 	- Punctuated equilibrium: Long periods of stability interrupted by quick change.
 	- Distantly related species can evolve similar adaptations.
 		- Result of similar environmental pressures.
-- # Evolution
 	- ## Convergent Evolution
 		- Analogous Structures
 			- Ex. Webbed feet, wings
@@ -112,6 +108,13 @@ alias:: Unit 7
 	- ## Divergent Evolution
 		- **Inherited from a common ancestor**.
 		- These can be modified by the environmental pressures, but still are devolved from a single ancestor.
+	- ## Vestigial Structures
+		- Remnants of once useful structures and organs.
+			- #+BEGIN_TIP
+			  Wisdom teeth were once useful for chewing before food was cooked. Now, they are unneeded and even annoying.
+			  #+END_TIP
+		- Have lost much or all of their functions.
+		- Typically reduced and eventually eliminated.
 	- # Evidence of Evolution
 		- ## Embryology
 		  id:: 69af0568-91fc-47ff-8c15-264c18904d31
@@ -124,6 +127,7 @@ alias:: Unit 7
 				- Transcription, translation, cell division, etc.
 			- More closely related organisms have more similar DNA.
 			- Common genes and proteins.
+<<<<<<< HEAD
 		- ## Vestigial Structures
 		  id:: 69af0394-7e54-4341-a2ae-6c795e4f20fe
 			- Remnants of once useful structures and organs.
@@ -193,6 +197,69 @@ alias:: Unit 7
 		- [[Nucleotide]]s, amino acids, etc were developed.
 - # RNA World Hypothesis
 	- RNA could have been the earliest genetic material.
+=======
+	- ## Continuing Evolution
+		- Evolutionary change is seen over the course of many generations.
+		- Mostly a very long process that is difficult to observe.
+			- Short generation times in bacteria and insects make it easier to observe.
+		- Pesticide and antibiotic resistance are observable examples.
+	- # Phylogenetic Trees and Cladograms
+		- Both show evolutionary relationships (phylogeny).
+		- Phylogramsa are proportional to time.
+		- ## Cladograms
+			- Occurs at nodes (branching points)
+				- Represents the last common ancestor of descendants that follow.
+			- The closest related things are the things with the recent common ancestor.
+		- ## Shared Derived Characters
+			- If you are familiar with namespaces, you may know that food:fruit:apple
+	- # Speciation
+	  id:: 1c5b809f-642c-4de9-969c-64a68641414f
+		- One species diverges into two distinct species
+		- **Species -> population able to interbreed and produce fertile offspring.**
+		  id:: 69b05675-ef54-426c-83e4-2774185b0425
+			- Some flaws though, wolfs can breed with dogs despite being different species.
+		- ## Allopatric Speciation
+			- Geographic barrier isolates gene pool
+			- Isolates population mutate and evolve differently.
+			- If the barrier were removed they could no longer breed
+				- This means a there is a new species by [definition](((69b05675-ef54-426c-83e4-2774185b0425))).
+		- ## Sympatric Speciation
+			- Non-geographic gene pool isolation.
+			- ### Behavioral
+				- Differences in courtship rituals, communication, or other behaviors that prevent mating.
+			- ### Polyploidy
+				- Errors during sex cell production can cause *polyploidy* (***multiple sets of chromosomes***).
+					- Common in plants.
+			- ### Temporal Isolation
+				- Species reproduce at different times.
+					- No longer interbreed because different breeding seasons -> gene pools aren't mixed from
+				-
+	- # Prezygotic v. Postzygotic
+		- Prezygotic -> before zygote
+		- Postzygotic -> after zygote
+			- Sometimes zygote aborts, etc — anything that makes it so that a mating occurs, but offspring is not present.
+	- # Types of Selection
+		- Can lead to [speciation](((1c5b809f-642c-4de9-969c-64a68641414f))).
+		- ## Directional Selection
+			- **For**: One extreme trait
+			- **Against**: The opposite extreme trait
+		- ## Stabilizing Selection
+			- **For**: Moderate trait
+			- **Against**: Both extremes traits
+		- ## Disruptive Selection
+			- **For**: Both extremes traits
+			- **Against**: Moderate trait
+	- # Miller-Urey Experiment
+		- Simulated conditions on early earth.
+		- **Goal**: See if organic molecules can assemble themselves.
+		- **Ingredients**: Water, methane, ammonia, hydrogen.
+			- **No oxygen**
+			- Added heat and sparks of electricity.
+		- **Outcome**: Produced variety of organic compounds that are the building blocks of life.
+			- [[Nucleotide]]s, amino acids, etc were developed.
+	- # RNA World Hypothesis
+		- RNA could have been the earliest genetic material.
+>>>>>>> eaacd3ebb3c60caeb9001b949ccd903d5afac603
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.7.pdf)
