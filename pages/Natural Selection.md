@@ -6,6 +6,8 @@ alias:: Unit 7
 	  logseq.order-list-type:: number
 	- {{embed ((69af05ba-694a-4c52-90a5-1e4bc00632e4))}}
 	  logseq.order-list-type:: number
+	- {{embed ((69af0394-7e54-4341-a2ae-6c795e4f20fe))}}
+	  logseq.order-list-type:: number
 - ---
 - # Notes
 - Before Charles Darwin
@@ -123,6 +125,7 @@ alias:: Unit 7
 			- More closely related organisms have more similar DNA.
 			- Common genes and proteins.
 		- ## Vestigial Structures
+		  id:: 69af0394-7e54-4341-a2ae-6c795e4f20fe
 			- Remnants of once useful structures and organs.
 				- #+BEGIN_TIP
 				  Wisdom teeth were once useful for chewing before food was cooked. Now, they are unneeded and even annoying.
