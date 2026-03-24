@@ -64,7 +64,28 @@ alias:: Unit 8
 		- ### Altruism
 			- **Altruistic behavior reduces individual fitness, but increases fitness of others**.
 			- Kin selection increasing survival of close relatives passes family genes on to the next generation.
+- # Ecosystems
+	- Matter and energy can not be destroyed and is reused.
+	- ## Spaceship Earth
+		- Earth is an open system in respect to energy, but essentially a closed system for matter.
+			- Light and heat energy from sun enters. Matter basically isn't entering or leaving.
+		- Concerns:
+			- Resources are finite.
+			- We can't truly get rid of waste.
+			- Population growth and sustainability.
+	- ## Autotrophs — "Producers"
+		- Produce their own food from non-living components.
+		- 2 types:
+			- Photosynthetic
+				- Plants, etc.
+			- Chemosynthetic
+		- Sunlight
+	- ## Heterotrophs — "Consumers"
+		- Organisms that do not make their own food.
+			- Includes fungi.
+		- Metabolize lipids, proteins, and carbohydrates for energy.
+			- Use hydrolysis then cellular respiration.
 - ---
 - ## Extra Resources
-- #### ![PDF of Slides](../assets/slideshows/unit.#.pdf)
+- #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
 - [[Mr. Novelly's "Extra Resources"]]
