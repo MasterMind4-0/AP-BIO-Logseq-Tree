@@ -23,12 +23,29 @@ alias:: Unit 8
 		  #+END_TIP
 - # Types of Behavior
 	- ## Innate
-		- Inherited, "Instinctive" or "instincts".
-		- Automatic and consistent
+		- **Inherited**, "Instinctive" or "instincts".
+		- **Automatic** and consistent
+		- ### Simple Innate Behaviors
+			- #### Taxis
+				- **Movement towards** (***positive taxis***) **or away from** (***negative taxis***) **a stimulus** .
+			- #### Kinesis
+				- **Random movement in response to a stimulus**.
+					- Example: Bugs scattering
 	- ## Learned
 		- Ability to learn is inherited, but the behavior develops during animal's lifetime.
+			- **Learned behaviors**.
 		- Variable and flexible
 			- Changes with experience or environment.
+		- ### Associative learning
+			- Learning to associate a stimulus with a consequence.
+			- #### Operant Conditioning
+				- "Trial and error" learning
+			- **Associate behaviors with reward or punishment**.
+				- Example: Learning what food is poison, and what is not.
+			- #### Classical/Pavlovian Conditioning
+				- Associate one stimulus with another.
+					- Example:
+					  ![image.png](../assets/image_1774458586688_0.png)
 	- ## Social Behaviors
 		- ### Communication
 			- Increase fitness by:
@@ -43,7 +60,8 @@ alias:: Unit 8
 				- Coordination
 				  logseq.order-list-type:: number
 		- ### Dominance Hierarchies
-			- Social ranking system
+			- **Social ranking system**
+				- i.e. alpha systems
 			- Increases fitness by:
 				- Less fighting
 				  logseq.order-list-type:: number
@@ -74,15 +92,15 @@ alias:: Unit 8
 			- We can't truly get rid of waste.
 			- Population growth and sustainability.
 	- ## Autotrophs — "Producers"
-		- Produce their own food from non-living components.
-		- 2 types:
+		- **Produce their own food from non-living** (*in-organic*) **components**.
+		- Two types:
 			- Photosynthetic
 				- Plants, etc.
 			- Chemosynthetic
 		- Sunlight
 	- ## Heterotrophs — "Consumers"
-		- Organisms that do not make their own food.
-			- Includes fungi.
+		- **Organisms that do not make their own food**.
+			- Includes fungi
 		- Metabolize lipids, proteins, and carbohydrates for energy.
 			- Use hydrolysis then cellular respiration.
 - ---
