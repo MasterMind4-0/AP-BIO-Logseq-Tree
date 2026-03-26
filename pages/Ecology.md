@@ -97,12 +97,41 @@ alias:: Unit 8
 			- Photosynthetic
 				- Plants, etc.
 			- Chemosynthetic
+		- **Nitrogen and phosphorous are important nutrients** for photosynthetic organisms (plants)
+			- Phosphorous is the more important of the two and is often more scarce.
+			- Especially algae
 		- Sunlight
 	- ## Heterotrophs — "Consumers"
 		- **Organisms that do not make their own food**.
 			- Includes fungi
 		- Metabolize lipids, proteins, and carbohydrates for energy.
 			- Use hydrolysis then cellular respiration.
+- ## Biochemical Oxygen Demand (BOD)
+	- **Amount of O_{2} a quantity of water uses over a period of time at a specific temperature.**
+	- **Higher BOD = More pollution**
+	- **High BOD = Low dissolved O_{2}** (DO) available for other organisms.
+	- Oxygen demanding waste feeds microbial decomposer and simulates oxygen consumption.
+		- Example: Sewage, paper pulp, or food-processing wastes.
+		- More waste -> More microbial growth -> More O_{2} consumption -> higher BOD -> lower DO
+	- ### Hypoxic and Anoxic
+		- **Hypoxic** — low DO, basically suffocating the fauna.
+		- **Anoxic** — zero DO
+- # Eutrophication
+	- Lakes age and eventually get filled with sediment.
+	- ## Preventing
+		- Reduce phosphorus and nitrogen entering in the first place.
+		- **Riparian buffers**
+			- Plants (typically trees) filter nutrients before the reach water.
+		- Aeration can limit algae growth.
+	- ## Effects
+- # Pollution
+	- ## Thermal Pollution
+		- Heat releases from power plants, factories, etc.
+		- Temperature can exceed optimal tolerance range.
+		- Water temperature inversely proportional to dissolve oxygen.
+			- #+BEGIN_TIP
+			  Hotter the water, less oxygen it can hold.
+			  #+END_TIP
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
