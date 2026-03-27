@@ -106,23 +106,22 @@ alias:: Unit 8
 			- Includes fungi
 		- Metabolize lipids, proteins, and carbohydrates for energy.
 			- Use hydrolysis then cellular respiration.
-- ## Biochemical Oxygen Demand (BOD)
-	- **Amount of O_{2} a quantity of water uses over a period of time at a specific temperature.**
-	- **Higher BOD = More pollution**
-	- **High BOD = Low dissolved O_{2}** (DO) available for other organisms.
-	- Oxygen demanding waste feeds microbial decomposer and simulates oxygen consumption.
-		- Example: Sewage, paper pulp, or food-processing wastes.
-		- More waste -> More microbial growth -> More O_{2} consumption -> higher BOD -> lower DO
-	- ### Hypoxic and Anoxic
-		- **Hypoxic** — low DO, basically suffocating the fauna.
-		- **Anoxic** — zero DO
+	- ## Biochemical Oxygen Demand (BOD)
+		- **Amount of O_{2} a quantity of water uses over a period of time at a specific temperature.**
+		- **Higher BOD = More pollution**
+		- **High BOD = Low dissolved O_{2}** (DO) available for other organisms.
+		- Oxygen demanding waste feeds microbial decomposer and simulates oxygen consumption.
+			- Example: Sewage, paper pulp, or food-processing wastes.
+			- More waste -> More microbial growth -> More O_{2} consumption -> higher BOD -> lower DO
+		- ### Hypoxic and Anoxic
+			- **Hypoxic** — low DO, basically suffocating the fauna.
+			- **Anoxic** — zero DO
 - # Eutrophication
-	- Lakes age and eventually get filled with sediment.
+	- Bodies of water gain a surplus of nutrients like phosphorous and nitrogen. This leads to uncontrolled growth leading to unbalanced ecosystem. Eventually leading to the death of the ecosystem.
 	- ## Preventing
 		- Reduce phosphorus and nitrogen entering in the first place.
-		- **Riparian buffers**
-			- Plants (typically trees) filter nutrients before the reach water.
-		- Aeration can limit algae growth.
+		- **Plants (typically trees) filter nutrients before the reach water**, this is called **Riparian Buffers**.
+		- **Aeration can limit algae growth**.
 	- ## Effects
 - # Pollution
 	- ## Thermal Pollution
