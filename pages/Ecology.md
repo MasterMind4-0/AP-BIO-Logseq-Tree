@@ -132,6 +132,17 @@ alias:: Unit 8
 			- #+BEGIN_TIP
 			  Hotter the water, less oxygen it can hold.
 			  #+END_TIP
+- # Ecosystem Energy
+	- **Endotherms** use a large portion of their energy to maintain body temperature (homeostatis).
+	- **Ectotherms** cannot regulate their own temperature.
+		- Must instead regulate temperature behaviorally.
+			- Move to heat to warm up, move to cold to cool down.
+	- Metabolic rate per unit body mass, however, is higher in smaller animals.
+		- Metabolic rate is directly proportional to body size.
+	- ### Food Chains
+		- Energy flow basically. ***ARROWS GO UP***.
+		- Every level up the chain, 10% of the energy is passed up.
+			- The rest is lost as heat.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
