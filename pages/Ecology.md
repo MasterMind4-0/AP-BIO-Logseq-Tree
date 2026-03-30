@@ -142,6 +142,68 @@ alias:: Unit 8
 		- Energy flow basically. ***ARROWS GO UP***.
 		- Every level up the chain, 10% of the energy is passed up.
 			- The rest is lost as heat.
+- # Population growth
+	- # ==Math Formulas==
+		- ## Population Growth Rate
+			- Population growth = # of births - # of deaths
+			- If births > deaths, population is increasing
+			- If births < deaths, population is decreasing
+			- if births = deaths, population is not increasing or decreasing.
+			- #+BEGIN_EXPORT latex
+			  \frac{dN}{dt} = B - D
+			  #+END_EXPORT
+				- dt = change in time
+				- N = Population size
+				- B = Birth rate
+				- D = Death rate
+		- ## Exponential Population Growth
+			- Individuals reproduce at a fixed rate.
+			- As population increases, rate increases as well.
+			- r_{max} reached under ideal conditions (not realistic)
+				- Unlimited resources
+				- No predation or disease
+				- Max growth rate possible
+			- #+BEGIN_EXPORT latex
+			  \frac{dN}{dt} = r_{max} N
+			  #+END_EXPORT
+				- dt = change in time
+				- N = population size
+				- r_{max} = maximum per capita growth rate of population
+		- ## Logistic Population Growth
+			- Population growth slows or stops due to limited factors.
+			- Levels out at acrrying capacity (*k*).
+				- Largest population an environment can support.
+			- #+BEGIN_EXPORT latex
+			  \frac{dN}{dt} = r_{max} N \frac{K-N}{K}
+			  #+END_EXPORT
+				- dt = change in time
+				- N = population size
+				- r_{max} = maximum per capita growth rate of population
+				- K = carrying capacity
+	- ## Density-dependent Limiting Factors
+		- Depends on population size
+			- As size increases, so does its limiting effect.
+		- Includes:
+			- Competition
+			  logseq.order-list-type:: number
+			- Predation
+			  logseq.order-list-type:: number
+			- Parasitism
+			  logseq.order-list-type:: number
+			- Disease
+			  logseq.order-list-type:: number
+			- Stress
+			  logseq.order-list-type:: number
+	- ## Density-indepedent Limiting Factors
+		- Affects all populations the same way
+			- Regardless of size of the population
+		- Includes:
+			- Weather
+			  logseq.order-list-type:: number
+			- Natual Disastrs
+			  logseq.order-list-type:: number
+			- Human Activities
+			  logseq.order-list-type:: number
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
