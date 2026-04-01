@@ -144,6 +144,9 @@ alias:: Unit 8
 			- The rest is lost as heat.
 - # Population growth
 	- # ==Math Formulas==
+		- #+BEGIN_WARNING
+		  You don't have to memorize these formulas! They are provided on tests.
+		  #+END_WARNING
 		- ## Population Growth Rate
 			- Population growth = # of births - # of deaths
 			- If births > deaths, population is increasing
@@ -171,7 +174,7 @@ alias:: Unit 8
 				- r_{max} = maximum per capita growth rate of population
 		- ## Logistic Population Growth
 			- Population growth slows or stops due to limited factors.
-			- Levels out at acrrying capacity (*k*).
+			- Levels out at carrying capacity (*k*).
 				- Largest population an environment can support.
 			- #+BEGIN_EXPORT latex
 			  \frac{dN}{dt} = r_{max} N \frac{K-N}{K}
@@ -180,30 +183,85 @@ alias:: Unit 8
 				- N = population size
 				- r_{max} = maximum per capita growth rate of population
 				- K = carrying capacity
-	- ## Density-dependent Limiting Factors
-		- Depends on population size
-			- As size increases, so does its limiting effect.
-		- Includes:
-			- Competition
-			  logseq.order-list-type:: number
-			- Predation
-			  logseq.order-list-type:: number
-			- Parasitism
-			  logseq.order-list-type:: number
-			- Disease
-			  logseq.order-list-type:: number
-			- Stress
-			  logseq.order-list-type:: number
-	- ## Density-indepedent Limiting Factors
-		- Affects all populations the same way
-			- Regardless of size of the population
-		- Includes:
-			- Weather
-			  logseq.order-list-type:: number
-			- Natual Disastrs
-			  logseq.order-list-type:: number
-			- Human Activities
-			  logseq.order-list-type:: number
+	- ## Limiting Factors
+		- Factor that limits a population. Things like not having enough food, too many predators, etc.
+		- ## Density-dependent Limiting Factors
+			- Depends on population size
+				- As size increases, so does its limiting effect.
+			- Includes:
+				- Competition
+				  logseq.order-list-type:: number
+				- Predation
+				  logseq.order-list-type:: number
+				- Parasitism
+				  logseq.order-list-type:: number
+				- Disease
+				  logseq.order-list-type:: number
+				- Stress
+				  logseq.order-list-type:: number
+		- ## Density-independent Limiting Factors
+			- Affects all populations the same way
+				- Regardless of size of the population
+			- Includes:
+				- Weather
+				  logseq.order-list-type:: number
+				- Natual Disastrs
+				  logseq.order-list-type:: number
+				- Human Activities
+				  logseq.order-list-type:: number
+- # Community Ecology
+	- ## Symbiosis
+		- ### Mutualism
+			- Both benefit
+		- ### Predation/parasitism
+			- One benefits, one is harmed
+				- Example: Mosquito bites person. Mosquito benefits, person harmed.
+		- ### Commensalism
+			- One benefits, the other is neither harmed nor helped (neutral)
+				- Example: Barnacles on whale. Barnacles benefit, whale doesn't benefit and isn't harmed.
+	- ## Niche
+		- An organism's role in its environment
+			- Where it lives, what it eats, etc.
+		- Within physical tolerance range
+			- Temperature, moisture, etc.
+		- ### Competition
+			- **Competitive Exclusion Principle**: No two species can occupy the same niche.
+			- One will out-compete the other
+				- The "loser" can die out, be forced to another niche, or take the same niche in a community without one.
+		- ### Niche Partitioning
+			- Natural selection favors individuals that have less niche overlap.
+			- Species will evolve distinct niches with reduced competition.
+			- #### Temporal
+				- Same resource, different times
+			- #### Spatial
+				- Different habitats
+			- #### Morphological
+				- Different body size or shape.
+				- Example: [[Darwin's Finches]]
+	- ## Keystone Species
+	  id:: 69cd581f-b743-453a-ba2f-343f044b4755
+		- A species that holds everything about it. Think of the pyramid or that one meme from xcvt.
+		- Maintains habitats for other species
+		- Examples:
+			- Krill (food source for tons of animals)
+			- Honey Bees (pollinators for tons of plants
+	- ## Trophic Cascade
+		- Disruption to a food web when populations of one organism are increased or decreased.
+		- More severe if [keystone species](((69cd581f-b743-453a-ba2f-343f044b4755)))
+		- Viewed top-down or bottom-up.
+	- ## Biodiversity
+		- Increases both resistance (ability to remain unchanged) and resilience (ability to recover following a disturbance) of an ecosystem.
+		- ### Biodiversity Loss
+			- Populations must be widespread and diverse to avoid inbreeding depression.
+				- #+BEGIN_TIP
+				  Remember: Small populations with low genetic diversity are more susceptible to genetic drift.
+				  #+END_TIP
+				- Higher probability of genetic disorders affecting offspring.
+				- Examples:
+					- Invasive species
+					- Habitat loss
+		- ### Bio-magnification
+			- Concentration of chemicals increase at trophic level as predators consume all the chemicals bio-accumulated in their prey.
 - ---
 - ## Extra Resources
 - #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
