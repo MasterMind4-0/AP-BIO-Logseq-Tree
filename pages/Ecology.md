@@ -264,5 +264,6 @@ alias:: Unit 8
 			- Concentration of chemicals increase at trophic level as predators consume all the chemicals bio-accumulated in their prey.
 - ---
 - ## Extra Resources
+  tags:: resource
 - #### ![PDF of Slides](../assets/slideshows/unit.8.pdf)
 - [[Mr. Novelly's "Extra Resources"]]

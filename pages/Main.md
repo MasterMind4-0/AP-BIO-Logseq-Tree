@@ -5,14 +5,16 @@
 	- Lastly, look at the "***Extra Resources***" section for some extra stuff, useful links, and the .pdf file of the units slideshows (those ones that are shown during Mr. Novelly's classes). It also has a link to [[Mr. Novelly's "Extra Resources"]].
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
-- [[Ecology]] - Unit 8
-- [[Natural Selection]] - Unit 7
-- [[Gene Expression and Regulation]] - Unit 6
-- [[Unit 5]] - Unit 5
-- [[Unit 4]] - Unit 4
-- [[Unit 3]] - Unit 3
-- [[Unit 2]] - Unit 2
 - [[Chemistry of Life]] - Unit 1
+- [[Unit 2]] - Unit 2
+- [[Unit 3]] - Unit 3
+- [[Unit 4]] - Unit 4
+- [[Unit 5]] - Unit 5
+- [[Gene Expression and Regulation]] - Unit 6
+- [[Natural Selection]] - Unit 7
+- [[Ecology]] - Unit 8
+- ====================
+- [[AP Exam Prep]]
 -
 - ## Thanks and Credits
 -

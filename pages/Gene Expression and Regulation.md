@@ -339,6 +339,7 @@ alias:: Unit 6
 			  logseq.order-list-type:: number
 - ---
 - ## Extra Resources
+  tags:: resource
 - #### ![PDF of Slides](../assets/slideshows/unit.6.pdf)
 - [Khan Academy Lessons](https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation)
   collapsed:: true
