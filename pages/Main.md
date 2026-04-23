@@ -6,7 +6,7 @@
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
 - [[Chemistry of Life]] - Unit 1
-- [[Unit 2]] - Unit 2
+- [[Cell Structure and Function]] - Unit 2
 - [[Unit 3]] - Unit 3
 - [[Unit 4]] - Unit 4
 - [[Unit 5]] - Unit 5

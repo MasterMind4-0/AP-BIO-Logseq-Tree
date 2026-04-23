@@ -1,17 +1,36 @@
-# Main Concepts
+alias:: Unit 2
+
+- # Main Concepts
 -
 - ---
 - # Notes
 - # All Cells Have
 	- Surrounded by plasma membranes
 	- Have cytosol
+		- Aqueous (watery) fluid substance within the membrane.
+	- Cytoplasm = cytosol + organelles
+	- Have one or more chromosomes
+		- Genetic info in the form of [[DNA]].
+	- Have [[ribosome]]s.
+		- Tiny "organelles" that synthesize proteins from [[mRNA]].
+- # Prokaryotic Cells
+	- ![image.png](../assets/unit-2/image_1776807500313_0.png)
+	- No nucleus.
+		- DNA is instead in a nucleoid region.
+	- No membrane-bound organelles.
+	- Single cells organisms (*unicellular*), like bacteria.
+	- Cell wall
 	-
-- # Prokaryotics
-- # Euraryots
--
+- # Eukaryotic Cells
+	- ![image.png](../assets/unit-2/image_1776807564242_0.png)
+	- Chromosomes in nucleus.
+	- No membrane-bound organelles.
+	- Single cells organisms (*unicellular*), like bacteria.
+	- Cell wall
 - # Ribosomes
 	- ## Free ribosomes
 		- Floating in cytosol and produce
+	- ##
 - # Endosymbiont Theory
 	- ## Evidence
 - # Organelles
