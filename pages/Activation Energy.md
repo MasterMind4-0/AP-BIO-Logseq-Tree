@@ -1,0 +1,3 @@
+- The amount of energy required to start a reaction.
+- Reactions can speed up with **lower** activation energy.
+- Reactions can slow down with **higher** activation energy.
