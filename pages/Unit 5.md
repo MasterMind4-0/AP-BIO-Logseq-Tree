@@ -97,10 +97,14 @@
 			-
 	- ## Chi Square
 		- God bless your soul — good luck.
-		- ### Negative Hypothesis
+		- ### Negative "Null" Hypothesis
+			- Chi-square value less than critical value.
+				- "Failed to reject null".
 			- "There is no significant difference between observed and expected values."
 			- Why? **Gene linkage**.
 		- ### Positive Hypothesis
+			- Chi-Square value greater than critical value.
+				- "Reject null"
 			- "There is significant difference between observed and expected values."
 		- ### How to do on Calc
 			- [STAT] -> Edit
