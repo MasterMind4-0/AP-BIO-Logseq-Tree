@@ -1,4 +1,6 @@
-# Main Concepts
+alias:: Unit 5
+
+- # Main Concepts
 -
 - ---
 - # Notes
@@ -45,7 +47,7 @@
 			- ((69eac2b3-fc1c-4ad1-a5a2-5d75b9e663f5))
 		- ## Interphase I
 			- ![image.png](../assets/image_1776995079117_0.png)
-			- Similar to the mitosis interphase from [[Unit 4]].
+			- Similar to the mitosis interphase from [[Cell Communication and Cell Cycle]].
 			- Phases:
 				- G1
 				  logseq.order-list-type:: number

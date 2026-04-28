@@ -7,9 +7,9 @@
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
 - [[Chemistry of Life]] - Unit 1
 - [[Cell Structure and Function]] - Unit 2
-- [[Unit 3]] - Unit 3
-- [[Unit 4]] - Unit 4
-- [[Unit 5]] - Unit 5
+- [[Cellular Energetics]] - Unit 3
+- [[Cell Communication and Cell Cycle]] - Unit 4
+- [[Heredity]] - Unit 5
 - [[Gene Expression and Regulation]] - Unit 6
 - [[Natural Selection]] - Unit 7
 - [[Ecology]] - Unit 8
