@@ -28,33 +28,40 @@ alias:: Unit 3
 - # Reactions
 	- ## Speeding up reactions
 		- Use enzymes to speed up reactions
-		- ### Ways to speed up
+		- ### Speeding Up the Reaction Rate
 			- Add more enzyme
 			  logseq.order-list-type:: number
-				- When the amount of enzymes is greater than the amount
+				- However, when the amount of enzymes is greater than the amount of substrate, adding more enzyme will no longer increase the rate of the reaction
 - # Energy
 	- ## Endergonic and Exergonic
 		- ### Endergonic
-			-
+			- Energy is required as a reactant.
+		- ### Exergonic
+			- Energy is produced as a product.
+			- #+BEGIN_TIP
+			  Think **Ex**ergonic -> **Ex**iting energy
+			  #+END_TIP
 	- ## Energy Coupling
 		- All endergonic reactions are pairs with a exergonic, and vice versa.
-- # Photosynthesis
+- # [[Photosynthesis]]
 	- #+BEGIN_EXPORT latex
 	  6CO_{2} + 6H_{2}O + Photons → C_{6}H_{12}O_{6} + 6O_{2}
 	  #+END_EXPORT
 		- *Photons* are the sunlight energy.
 	- ## Light-Dependent
+		- ![image.png](../assets/image_1777428735645_0.png)
 		- Occurs in the thylakoid.
 		- Reactants (*inputs*):
 			- H_{2}O
-			- Light energy
+			- Light energy (*Photons*)
 		- Product (*output*):
-			- [[ATP]]
-			- NADPH
+			- [[ATP]] (*Goes to Calvin Cycle*)
+			- NADPH (*Goes to Calvin Cycle*)
 			- Plus, by-product of O_{2}
 				- This is the oxygen the plants produce!
 	- ## Light-Independent (Calvin Cycle)
 		- ![](../assets/4c9fbc7e4f158fd4bf3e1114e9a7ebe47d08f020.png)
+		- The Calvin Cycle is a
 		- Reactants:
 			- 3CO_{2}
 		- Products:
@@ -67,10 +74,10 @@ alias:: Unit 3
 			- Reduction #card
 			  logseq.order-list-type:: number
 				- ![image.png](../assets/image_1777422462805_0.png)
-				- Energy input from ATP and NADPH
-				- Reduction -> gains electrons
+				- ATP and NADPH (from the light dependent reactions) come in and convert the 3-PGA to G3P. The each 3-PGA molecule receives a phosphate group from ATP (turning ATP -> ADP). Then, each molecule is [reduced]([[Oxidation and Reduction]]) with electrons from the NADPH electron carrier.
 			- Regeneration #card
 			  logseq.order-list-type:: number
+				- Then, some G3P molecules go to make glucose, while others must be recycled to regenerate the RuBP. Regeneration requires some more ATP and involves a lot more reactions.
 - # Cellular Respiration
 	- ## Phases
 		- Glycolysis

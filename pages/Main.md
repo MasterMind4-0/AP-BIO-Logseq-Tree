@@ -17,6 +17,7 @@
 - [[AP Exam Prep]]
 -
 - ## Thanks and Credits + Licenses
+	- Want to help out? [[Guide to Helping]].
 	- ### Licences
 		- All the work displayed here (and any other page) is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 			- **BY** -> Credit Creator
