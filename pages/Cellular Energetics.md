@@ -39,10 +39,12 @@ alias:: Unit 3
 	- ## Energy Coupling
 		- All endergonic reactions are pairs with a exergonic, and vice versa.
 - # Photosynthesis
-- #+BEGIN_EXPORT latex
-  6CO_{2} + 6H_{2}O = C_{6}
-  #+END_EXPORT
+	- #+BEGIN_EXPORT latex
+	  6CO_{2} + 6H_{2}O + Photons → C_{6}H_{12}O_{6} + 6O_{2}
+	  #+END_EXPORT
+		- *Photons* are the sunlight energy.
 	- ## Light-Dependent
+		- Occurs in the thylakoid.
 		- Reactants (*inputs*):
 			- H_{2}O
 			- Light energy
@@ -52,15 +54,17 @@ alias:: Unit 3
 			- Plus, by-product of O_{2}
 				- This is the oxygen the plants produce!
 	- ## Light-Independent (Calvin Cycle)
+		- ![](../assets/4c9fbc7e4f158fd4bf3e1114e9a7ebe47d08f020.png)
 		- Reactants:
-			- CO_{2}
+			- 3CO_{2}
 		- Products:
-			- C_{6}  Glucose
+			- 3C_{6}H_{12}O_{6} (*Glucose*)
+			-
 		- ### Phases:
-			- Carbon Fixation
+			- **Carbon Fixation**
 			  logseq.order-list-type:: number
-				- CO_{2} binds to RuBP
-				  logseq.order-list-type:: number
+				- ![](../assets/image_17778911892983.png)
+				- 3CO_{2} binds to RuBP (*aka rubisco*), an enzyme. Allowing the molecules to bond and form a six-carbon molecule. This molecule, however, is unstable and splits into two three-carbon molecules.
 			- Reduction
 			  logseq.order-list-type:: number
 				- Energy input from ATP and NADPH
