@@ -59,19 +59,19 @@ alias:: Unit 3
 			- 3CO_{2}
 		- Products:
 			- 3C_{6}H_{12}O_{6} (*Glucose*)
-			-
 		- ### Phases:
-			- **Carbon Fixation**
+			- **Carbon Fixation** #card
 			  logseq.order-list-type:: number
 				- ![](../assets/image_17778911892983.png)
-				- 3CO_{2} binds to RuBP (*aka rubisco*), an enzyme. Allowing the molecules to bond and form a six-carbon molecule. This molecule, however, is unstable and splits into two three-carbon molecules.
-			- Reduction
+				- 3CO_{2} binds to RuBP with the help from rubisco, an enzyme. Allowing the molecules to bond and form a six-carbon molecule. This molecule, however, is unstable and splits into two three-carbon compounds called 3-PGA.
+			- Reduction #card
 			  logseq.order-list-type:: number
+				- ![image.png](../assets/image_1777422462805_0.png)
 				- Energy input from ATP and NADPH
 				  logseq.order-list-type:: number
 				- Reduction -> gains electrons
 				  logseq.order-list-type:: number
-			- Regeneration of Starting Compound
+			- Regeneration #card
 			  logseq.order-list-type:: number
 - # Cellular Respiration
 	- ## Phases
