@@ -68,9 +68,7 @@ alias:: Unit 3
 			  logseq.order-list-type:: number
 				- ![image.png](../assets/image_1777422462805_0.png)
 				- Energy input from ATP and NADPH
-				  logseq.order-list-type:: number
 				- Reduction -> gains electrons
-				  logseq.order-list-type:: number
 			- Regeneration #card
 			  logseq.order-list-type:: number
 - # Cellular Respiration
