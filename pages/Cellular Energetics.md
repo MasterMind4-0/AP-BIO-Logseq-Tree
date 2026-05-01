@@ -12,7 +12,7 @@ alias:: Unit 3
 		- Lock and Key
 		- Induced fit
 	- ## Anabolic Catabolic
-		- ### anabolic
+		- ### Anabolic
 			- #+BEGIN_TIP
 			  Think of "and" as in creating.
 			  #+END_TIP
