@@ -6,7 +6,7 @@ alias:: Unit 6
 - # Notes
 - [[DNA]] = Deoxyribonucleic acid
   id:: 695c9546-201c-411b-9c3f-a3e5cf7e4640
-	- [[DNA]] is a [[Nucleic Acid]] polymer made up of [[Nucleotide]]s.
+	- [[DNA]] (*a [[Nucleic Acid]]*) is a polymer made up of [[Nucleotide]] monomers.
 - These [[Nucleotide]]s have four different nitrogenous bases
   id:: 695c95a5-9bfb-48dd-8dd2-f6c379f4dfca
 	- ==**Adenine**== (*a-duhneen*)

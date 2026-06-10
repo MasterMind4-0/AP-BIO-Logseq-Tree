@@ -6,6 +6,8 @@
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
 - [[Chemistry of Life]] - Unit 1
+	- [[Water]] properties.
+	- [[Macromolecule]]s
 - [[Cell Structure and Function]] - Unit 2
 - [[Cellular Energetics]] - Unit 3
 - [[Cell Communication and Cell Cycle]] - Unit 4
