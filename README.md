@@ -1,2 +1,5 @@
-# What's this branch?
-This branch is exclusively for Logseq commits and so forth. When setting up, make sure to push commits to this branch. It will later be merged with main when it reaches certain level.
+# What is this?
+These were my AP biology notes from the time. Open-sourced after some old friends asked for them.
+
+# How to access this?
+Preferably use [Logseq](https://github.com/logseq/logseq/releases/tag/0.10.15) (the OG version, not the newer DB version) to assess this resource. However, you technically can access them without Logseq as they are simply markdown files. The only difference is you won't have inter-page connectivity.
