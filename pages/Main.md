@@ -5,12 +5,24 @@
 	- Lastly, look at the "***Extra Resources***" section for some extra stuff, useful links, and the .pdf file of the units slideshows (those ones that are shown during Mr. Novelly's classes). It also has a link to [[Mr. Novelly's "Extra Resources"]].
 - # Units
   id:: 695cf171-12d2-458e-9a13-5e9cdc215417
-- [[Gene Expression and Regulation]] - Unit 6
-- [[Unit 5]] - Unit 5
-- [[Unit 4]] - Unit 4
-- [[Unit 3]] - Unit 3
-- [[Unit 2]] - Unit 2
 - [[Chemistry of Life]] - Unit 1
+	- [[Water]] properties.
+	- [[Macromolecule]]s
+- [[Cell Structure and Function]] - Unit 2
+- [[Cellular Energetics]] - Unit 3
+- [[Cell Communication and Cell Cycle]] - Unit 4
+- [[Heredity]] - Unit 5
+- [[Gene Expression and Regulation]] - Unit 6
+- [[Natural Selection]] - Unit 7
+- [[Ecology]] - Unit 8
+- ====================
+- [[AP Exam Prep]]
 -
-- ## Thanks and Credits
--
+- ## Thanks and Credits + Licenses
+	- Want to help out? [[Guide to Helping]].
+	- ### Licences
+		- All the work displayed here (and any other page) is licensed under [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+			- **BY** -> Credit Creator
+			- **NC** -> Noncommercial
+			- **SA** -> Share Alike
+				- (When using it for your work, it must be published under the same license).

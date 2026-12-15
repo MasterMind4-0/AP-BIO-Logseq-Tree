@@ -1,4 +1,4 @@
-tags:: [[macro-molecule]]
+tags:: [[Macromolecule]]
 
 - A macro-molecule that is made up of a **deoxyribose sugar**, a **phosphate group**, and a **nitrogenous base**.
 	- Example of **nitrogenous base**:

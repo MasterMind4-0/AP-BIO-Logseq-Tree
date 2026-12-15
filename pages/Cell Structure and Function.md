@@ -1,0 +1,99 @@
+alias:: Unit 2
+
+- # Main Concepts
+-
+- ---
+- # Notes
+- # All Cells Have
+	- Surrounded by plasma membranes
+	- Have cytosol
+		- Aqueous (watery) fluid substance within the membrane.
+	- Cytoplasm = cytosol + organelles
+	- Have one or more chromosomes
+		- Genetic info in the form of [[DNA]].
+	- Have [[ribosome]]s.
+		- Tiny "organelles" that synthesize proteins from [[mRNA]].
+- # Prokaryotic Cells
+	- ![image.png](../assets/unit-2/image_1776807500313_0.png)
+	- No nucleus.
+		- DNA is instead in a nucleoid region.
+	- No membrane-bound organelles.
+	- Single cells organisms (*unicellular*), like bacteria.
+	- Cell wall
+	-
+- # Eukaryotic Cells
+	- ![image.png](../assets/unit-2/image_1776807564242_0.png)
+	- Chromosomes in nucleus.
+	- No membrane-bound organelles.
+	- Single cells organisms (*unicellular*), like bacteria.
+	- Cell wall
+- # Ribosomes
+	- ## Free ribosomes
+		- Floating in cytosol and produce
+	- ##
+- # Endosymbiont Theory
+	- ## Evidence
+- # Organelles
+	- ## ER
+		- ### Sooth ER
+			- Sythesises lipids
+			- Detoxifies he cell.
+	- Mitochondrion
+	- Vacuoles
+		- Central Vacuoles
+			- Store water, waste, chemicals etc.
+			- But is used to make plant cells turgid
+		- Pumping Vacuoles
+			- Pump water outside of the cell
+	- Cell walls
+		- Not used in any way for permeability.
+	-
+- # Plasma Membrane
+	- ## Membrane Permeability
+		- Small [[non-polar]] molecules
+			- Like O_{2}, N_{2}, and CO_{2}.
+		- Small uncharged [[polar]] molecules
+			- H_{2}O, glycerol, ethanol.
+		- Large uncharged polar molecules
+-
+- Diffusion
+	- Concentration gradient
+		- Molecules move **high -> low**.
+	- Equlibruim
+		- Equal concentration throughout environments.
+		- No net diffusion, but particles are still moving.
+	- Factors that affect diffusion
+		- Heat Energy
+		- Size of molecule
+- Osmosis
+	- Hypotonic
+		- Solution has a lower concentration of solutes than the cell
+		- Water moves from solution -> cell because of the more solutes in cell.
+		- Solution has:
+			- **Higher water potential** (relative to cell)
+			- **High water potential**
+	- Isotonic
+		- Solution has a equal concentration of solutes inside and outside of the cell.
+		- Equalibrium
+	- Hypertonic
+		- Solution has a higher concentration of solutes than the cell.
+		- Water moves from cell -> solution because of the more solutes in solution.
+-
+- Facilitated Diffusion
+	- Diffusion, however
+-
+- Active Diffusion/Transportation
+	- Energy (typically [[ATP]]) used to move molecules against concentration gradient
+	- ## NA^{+}/K^{+} pump
+- Electrochemical gradient
+	- Membrane potential
+	- Changes the
+- Surface Area to Volume ratio
+	- Why cells are small
+		- Informatoin crisis
+			- DNA is finite, bigger cells cause more demand on the DNA.
+-
+- ---
+- ## Extra Resources
+- #### ![PDF of Slides](../assets/slideshows/unit.2.pdf)
+- [[Mr. Novelly's "Extra Resources"]]
